@@ -21,26 +21,26 @@ PASS  light  jade-ink   on bg         6.57:1 (min 4.5)
 PASS  light  jade-ink   on surface    6.85:1 (min 4.5)
 PASS  light  focus      on bg         4.91:1 (min 3)  · focus ring
 PASS  light  focus      on surface    5.12:1 (min 3)  · focus ring
-PASS  dark   ink        on bg         16.11:1 (min 4.5)
-PASS  dark   ink        on surface    14.68:1 (min 4.5)
-PASS  dark   ink        on surface-2  13.09:1 (min 4.5)
-PASS  dark   ink        on raised     11.88:1 (min 4.5)
+PASS  dark   ink        on bg         16.03:1 (min 4.5)
+PASS  dark   ink        on surface    14.74:1 (min 4.5)
+PASS  dark   ink        on surface-2  13.19:1 (min 4.5)
+PASS  dark   ink        on raised     11.98:1 (min 4.5)
 PASS  dark   ink        on tint       10.43:1 (min 4.5)
-PASS  dark   ink-2      on bg         10.54:1 (min 4.5)
-PASS  dark   ink-2      on surface    9.60:1 (min 4.5)
-PASS  dark   ink-2      on surface-2  8.57:1 (min 4.5)
-PASS  dark   ink-2      on raised     7.77:1 (min 4.5)
-PASS  dark   ink-3      on bg         6.46:1 (min 3)  · large text and meta only
-PASS  dark   ink-3      on surface    5.89:1 (min 3)  · large text and meta only
+PASS  dark   ink-2      on bg         10.49:1 (min 4.5)
+PASS  dark   ink-2      on surface    9.64:1 (min 4.5)
+PASS  dark   ink-2      on surface-2  8.63:1 (min 4.5)
+PASS  dark   ink-2      on raised     7.84:1 (min 4.5)
+PASS  dark   ink-3      on bg         6.43:1 (min 3)  · large text and meta only
+PASS  dark   ink-3      on surface    5.91:1 (min 3)  · large text and meta only
 PASS  dark   on-accent  on accent     10.68:1 (min 4.5)
 PASS  dark   on-accent  on accent-hover 12.67:1 (min 4.5)
-PASS  dark   accent     on bg         11.77:1 (min 4.5)  · links
-PASS  dark   accent     on surface    10.72:1 (min 4.5)  · links
-PASS  dark   accent     on surface-2  9.57:1 (min 4.5)  · links
-PASS  dark   metal-ink  on bg         10.51:1 (min 4.5)  · eyebrows, small gold text
-PASS  dark   metal-ink  on surface    9.58:1 (min 4.5)
-PASS  dark   metal      on bg         8.79:1 (min 3)  · icons, hairlines, large display only
-PASS  dark   jade-ink   on bg         9.66:1 (min 4.5)
-PASS  dark   jade-ink   on surface    8.80:1 (min 4.5)
-PASS  dark   focus      on bg         10.31:1 (min 3)  · focus ring
-PASS  dark   focus      on surface    9.39:1 (min 3)  · focus ring
+PASS  dark   accent     on bg         11.71:1 (min 4.5)  · links
+PASS  dark   accent     on surface    10.77:1 (min 4.5)  · links
+PASS  dark   accent     on surface-2  9.63:1 (min 4.5)  · links
+PASS  dark   metal-ink  on bg         10.46:1 (min 4.5)  · eyebrows, small gold text
+PASS  dark   metal-ink  on surface    9.62:1 (min 4.5)
+PASS  dark   metal      on bg         8.75:1 (min 3)  · icons, hairlines, large display only
+PASS  dark   jade-ink   on bg         9.62:1 (min 4.5)
+PASS  dark   jade-ink   on surface    8.84:1 (min 4.5)
+PASS  dark   focus      on bg         10.26:1 (min 3)  · focus ring
+PASS  dark   focus      on surface    9.43:1 (min 3)  · focus ring

@@ -64,7 +64,8 @@
   --nav-h: 64px;
 
   /* Glass */
-  --glass-tint: 0.55;
+  --glass-tint: 0; /* Clear by default in both themes; the footer slider (mc-glass) can tint it */
+  --glass-dim: -0.18; /* how much the bars dim (dark: +) or lift (light: −) what shows through clear glass */
   --glass-blur: 22px;
   --glass-sat: 180%;
   --glass-rim: oklch(100% 0 0 / 0.62);
@@ -75,6 +76,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    --glass-dim: 0.28;
     --glass-rim: oklch(100% 0 0 / 0.16);
     --glass-edge: oklch(0% 0 0 / 0.4);
     --glass-border: oklch(100% 0 0 / 0.1);
@@ -82,6 +84,7 @@
   }
 }
 [data-theme="dark"] {
+  --glass-dim: 0.28;
   --glass-rim: oklch(100% 0 0 / 0.16);
   --glass-edge: oklch(0% 0 0 / 0.4);
   --glass-border: oklch(100% 0 0 / 0.1);
@@ -208,8 +211,8 @@ body::after {
   background:
     linear-gradient(180deg, oklch(100% 0 0 / 0.12), transparent 40%),
     var(--_tint);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
-  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat)) brightness(var(--_lift, 1));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat)) brightness(var(--_lift, 1));
   border: 1px solid var(--glass-border);
   box-shadow:
     inset 0 1px 0 var(--glass-rim),          /* brighter specular rim */
@@ -241,7 +244,19 @@ body::after {
 }
 .glass-thick { --glass-blur: 30px; --glass-sat: 190%; }
 .glass-thin { --glass-blur: 14px; }
-.glass-clear { --glass-tint: calc(var(--glass-tint-global, 0.55) * 0.45); }
+.glass-clear { --glass-tint: 0; } /* always clear, whatever the slider says */
+
+/* Clear glass with readable labels. On the floating bars (nav, phone tab bar, menu) the text and icons carry a soft
+   halo in the page colour, as strong as the glass is clear (none at Tinted), and in dark mode what shows through is
+   dimmed a little (lifted a little in light mode), as iOS clear glass does. The glass itself stays clear; a photo behind still shows its colours. */
+.nav, .tabbar, .menu-sheet {
+  --_halo: color-mix(in oklch, var(--bg) calc((1 - var(--glass-tint)) * 90%), transparent);
+  --_lift: calc(1 - (1 - var(--glass-tint)) * var(--glass-dim));
+  text-shadow: 0 0 1px var(--_halo), 0 0 3px var(--_halo), 0 0 6px var(--_halo), 0 0 14px var(--_halo);
+}
+:is(.nav, .tabbar, .menu-sheet) svg { filter: drop-shadow(0 0 1.5px var(--_halo)) drop-shadow(0 0 5px var(--_halo)); }
+:is(.nav, .tabbar, .menu-sheet) :is(.btn, .tab-book-dot) { text-shadow: none; }
+:is(.nav, .tabbar, .menu-sheet) :is(.btn, .tab-book-dot) svg { filter: none; }
 
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass { background: color-mix(in oklch, var(--glass-surface, var(--surface)) 94%, transparent); }

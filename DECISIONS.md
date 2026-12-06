@@ -64,6 +64,10 @@ Switching every child to `backwards` was tried first and dropped. Releasing the 
 
 **Liquid Glass.** Glass surfaces take their tint from the theme they sit in (`var(--glass-surface, var(--surface))`). That lets the HUFFS panel, which is dark in both themes through a scoped `data-theme="dark"`, carry dark glass controls inside a light page.
 
+**Dark theme is a deep burgundy, not brown (6 December 2026).** The owner found the first dark ground (`#17110F`, a warm brown-black) read brown on phones, where the hero fades straight into it. The dark grounds keep the same lightness steps but move to the wine hue of the brand's bordeaux: ground `#1F0E11`, surface `#2A161A`, raised panels `#351F24` and `#3D262B`, hairlines `#452E33` (all in `design/tokens.json`; every dark text pair still passes AA). The browser bar colour and the hero shader's dark ground use the same `#1F0E11`.
+
+**Glass is Clear by default, in both themes (6 December 2026).** The owner's choice. `--glass-tint` starts at 0 and the footer's Clear ↔ Tinted slider still lets a visitor tint it (kept in `mc-glass`; anyone who already moved it keeps their setting). Fully clear bars lost their labels over bright photos, so the floating bars (nav, phone tab bar, menu) do what iOS clear glass does: their text and icons carry a soft halo in the page colour, what shows through is dimmed a little in dark mode and lifted a little in light mode, and inactive tab labels use full ink. All three fade out as the glass is tinted.
+
 **Generated treatment images, not stock (6 December 2026).** The owner asked for a picture on every treatment card that shows the treatment. The business's own Instagram covers carry burned-in captions or collages, and a search of openly licensed photos found one usable frame, so 16 cards now show stand-ins generated in Google Flow (Nano Banana) to one brief and one palette. The HUFFS and blow-dry cards keep the business's own photos.
 
 - They show tools, products, hands, or guests with their eyes closed or seen from behind. None shows a result, a before/after or a brand, so no image makes a claim about the salon's work.

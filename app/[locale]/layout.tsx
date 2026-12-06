@@ -24,7 +24,7 @@ const alexandria = Alexandria({ subsets: ["arabic"], variable: "--font-alexandri
 export const viewport: Viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#F7F3EE" },
-    { media: "(prefers-color-scheme: dark)", color: "#17110F" },
+    { media: "(prefers-color-scheme: dark)", color: "#1F0E11" }, // design/tokens.json "night"
   ],
   width: "device-width",
   initialScale: 1,

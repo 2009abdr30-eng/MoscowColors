@@ -14,7 +14,7 @@ type Theme = "system" | "light" | "dark";
 /** iOS 27 nod: Clear ↔ Tinted glass slider, persisted. Plus Auto / Light / Dark theme. */
 export function GlassControls() {
   const t = useTranslations("footer");
-  const [glass, setGlass] = useState(0.55);
+  const [glass, setGlass] = useState(0); // Clear by default, matching --glass-tint in app/globals.css
   const [theme, setTheme] = useState<Theme>("system");
   const switching = useRef<ViewTransition | null>(null);
 

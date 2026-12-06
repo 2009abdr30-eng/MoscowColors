@@ -1,4 +1,4 @@
-axe-core wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa (2026-12-06T14:54:55.265Z), base http://localhost:3100
+axe-core wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa (2026-12-06T15:31:15.325Z), base http://localhost:3100
 128 page checks, 0 violations
 
 ✓ 1280 light /en                            0 violations

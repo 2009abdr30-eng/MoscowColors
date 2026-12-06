@@ -68,7 +68,7 @@ type RGB = [number, number, number];
 const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255) as RGB;
 const palettes = {
   light: { bg: hex("#F7F3EE"), a: hex("#EBCFC6"), b: hex("#E2CFAE"), c: hex("#B9CEC5"), line: hex("#FFFFFF"), amt: 0.42 },
-  dark: { bg: hex("#17110F"), a: hex("#4A2430"), b: hex("#3B2F1F"), c: hex("#1F3A33"), line: hex("#E6C9A0"), amt: 0.16 },
+  dark: { bg: hex("#1F0E11"), a: hex("#4A2430"), b: hex("#3B2F1F"), c: hex("#1F3A33"), line: hex("#E6C9A0"), amt: 0.16 },
 };
 const UNIFORMS = ["uTime", "uRes", "uBg", "uA", "uB", "uC", "uLine", "uLineAmt"] as const;
 

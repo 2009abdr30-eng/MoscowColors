@@ -1,4 +1,4 @@
-JS budget (2026-12-06T14:47:54.252Z), base http://localhost:3100
+JS budget (2026-12-06T15:20:25.504Z), base http://localhost:3100
 Home budget: 180 KB gzip
 
 /en                               10 scripts    164.1 KB gzip

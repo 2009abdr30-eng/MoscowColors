@@ -14,9 +14,9 @@
   --c-bordeaux-deep: oklch(32.13% 0.0868 7.52);
   --c-plum-noir: oklch(23.08% 0.0168 344.04);
   --c-plum-ink: oklch(43.45% 0.0236 344.76);
-  --c-night: oklch(18.45% 0.0109 39.26);
-  --c-night-surface: oklch(22.86% 0.0137 353.73);
-  --c-night-raised: oklch(26.97% 0.0175 346.76);
+  --c-night: oklch(18.99% 0.0294 8.85);
+  --c-night-surface: oklch(22.93% 0.0331 7.03);
+  --c-night-raised: oklch(26.96% 0.0351 4.87);
   --c-white: oklch(100.00% 0.0000 0.00);
 }
 :root, [data-theme="light"] {
@@ -42,14 +42,14 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: oklch(18.45% 0.0109 39.26);
-    --surface: oklch(22.86% 0.0137 353.73);
-    --surface-2: oklch(26.97% 0.0175 346.76);
-    --raised: oklch(29.93% 0.0183 349.16);
+    --bg: oklch(18.99% 0.0294 8.85);
+    --surface: oklch(22.93% 0.0331 7.03);
+    --surface-2: oklch(26.96% 0.0351 4.87);
+    --raised: oklch(29.90% 0.0356 5.21);
     --ink: oklch(94.96% 0.0120 67.68);
     --ink-2: oklch(81.77% 0.0171 353.74);
     --ink-3: oklch(68.15% 0.0196 351.42);
-    --line: oklch(31.64% 0.0193 351.32);
+    --line: oklch(33.02% 0.0346 4.82);
     --accent: oklch(85.04% 0.0633 76.26);
     --accent-hover: oklch(90.35% 0.0482 78.39);
     --on-accent: oklch(23.08% 0.0168 344.04);
@@ -63,14 +63,14 @@
 }
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: oklch(18.45% 0.0109 39.26);
-  --surface: oklch(22.86% 0.0137 353.73);
-  --surface-2: oklch(26.97% 0.0175 346.76);
-  --raised: oklch(29.93% 0.0183 349.16);
+  --bg: oklch(18.99% 0.0294 8.85);
+  --surface: oklch(22.93% 0.0331 7.03);
+  --surface-2: oklch(26.96% 0.0351 4.87);
+  --raised: oklch(29.90% 0.0356 5.21);
   --ink: oklch(94.96% 0.0120 67.68);
   --ink-2: oklch(81.77% 0.0171 353.74);
   --ink-3: oklch(68.15% 0.0196 351.42);
-  --line: oklch(31.64% 0.0193 351.32);
+  --line: oklch(33.02% 0.0346 4.82);
   --accent: oklch(85.04% 0.0633 76.26);
   --accent-hover: oklch(90.35% 0.0482 78.39);
   --on-accent: oklch(23.08% 0.0168 344.04);
