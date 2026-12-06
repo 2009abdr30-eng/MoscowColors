@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "siteName": "Moscow Colors Beauty Lounge & Spa",
+    "homeTitle": "Moscow Colors · Beauty lounge & spa in Zamalek and Sheikh Zayed",
+    "homeDescription": "Moroccan bath, Divine Aqua Therapy, hair treatments and permanent makeup by Rania Refaat. Two branches in Cairo. Book by phone or WhatsApp.",
+    "servicesTitle": "Treatments",
+    "servicesDescription": "Spa and body, hair, skin, brows and lips, and nails at Moscow Colors in Zamalek and Sheikh Zayed.",
+    "huffsTitle": "HUFFS Professional Hair Treatment",
+    "huffsDescription": "HUFFS is our in-house repair and nourishing hair formula, for the salon and for home. Shop on huffs.net.",
+    "teamTitle": "Our specialists",
+    "teamDescription": "The specialists our guests mention by name in their reviews.",
+    "branchesTitle": "Branches",
+    "branchesDescription": "Moscow Colors in Sheikh Zayed (4MIX Mall, Beverly Hills) and Zamalek (El Yamama Center). Hours, directions and booking.",
+    "reviewsTitle": "Reviews",
+    "reviewsDescription": "What guests say about Moscow Colors on Google, in their own words.",
+    "bookTitle": "Book",
+    "bookDescription": "Book Moscow Colors by phone or WhatsApp on our official line, +20 112 207 5533.",
+    "policyTitle": "Booking & deposit policy",
+    "policyDescription": "How booking, deposits and cancellations work at Moscow Colors.",
+    "styleguideTitle": "Styleguide"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main",
+    "tabBar": "Quick navigation",
+    "footerNav": "Footer",
+    "breadcrumb": "Breadcrumb",
+    "pause": "Pause reviews",
+    "play": "Play reviews",
+    "opensNewTab": "opens in a new tab",
+    "outOf5": "out of 5",
+    "reviewsCount": "{count} reviews",
+    "beforeAfter": "Before and after slider. Use the arrow keys to compare.",
+    "before": "Before",
+    "after": "After"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "spa": "Spa",
+    "huffs": "HUFFS",
+    "team": "Team",
+    "branches": "Branches",
+    "reviews": "Reviews",
+    "book": "Book",
+    "language": "العربية",
+    "languageLabel": "Read this page in Arabic"
+  },
+  "cta": {
+    "bookNow": "Book Now",
+    "bookNowAria": "Book Now: call {number}",
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Book on WhatsApp: {number}",
+    "explore": "Explore treatments",
+    "directions": "Get directions",
+    "bookBranch": "Book this branch",
+    "shopHuffs": "Shop on huffs.net",
+    "howToUse": "Full how-to guide",
+    "allServices": "All treatments",
+    "allReviews": "All reviews",
+    "readOnGoogle": "Read all reviews on Google",
+    "seeTeam": "Meet the team",
+    "seeBranch": "Branch details",
+    "followInstagram": "Follow {handle}",
+    "showMap": "Show map",
+    "viewTreatment": "View treatment"
+  },
+  "official": {
+    "badge": "Official booking line",
+    "only": "We will only contact you from this number.",
+    "replies": "We reply in English & Arabic",
+    "policy": "Booking & deposit policy",
+    "noPayments": "We never take payments on this website."
+  },
+  "hero": {
+    "eyebrow": "Beauty lounge & spa · Cairo",
+    "title": "A beauty lounge and spa in <em>Zamalek</em> and Sheikh Zayed.",
+    "lead": "Moroccan bath, the Aqua rituals, hair treatments and permanent makeup by Rania Refaat. One call or one message books it.",
+    "ratingZayed": "Sheikh Zayed",
+    "ratingZamalek": "Zamalek",
+    "onGoogle": "on Google",
+    "hours": "Open six days",
+    "branches": "2 branches",
+    "closedSundays": "Closed Sundays"
+  },
+  "signature": {
+    "eyebrow": "Signature",
+    "title": "The three treatments guests ask for by name.",
+    "lead": "We heard them most in reviews, and most warmly."
+  },
+  "explorer": {
+    "eyebrow": "Treatments",
+    "title": "Choose by what you need today.",
+    "label": "Treatment category",
+    "priceOnRequest": "Price on request"
+  },
+  "huffs": {
+    "eyebrow": "Our own formula",
+    "title": "HUFFS, made for hair that has been through a lot.",
+    "lead": "Our repair and nourishing treatment, enriched with argan oil and formaldehyde-free. We use it in the salon, and you can take it home.",
+    "routineLabel": "Routine",
+    "from": "From {price}",
+    "sizes": "500 ml and 1000 ml",
+    "priceChecked": "Price as listed on huffs.net",
+    "productQuestions": "Product orders and questions: {phone} · {email}",
+    "beforeAfterTitle": "Real results, before and after.",
+    "dragHint": "Drag to compare",
+    "storyTitle": "Why HUFFS",
+    "stepsTitle": "The routine, step by step",
+    "inSalonCta": "Book a HUFFS treatment",
+    "promisesTitle": "When you order from huffs.net",
+    "contactTitle": "Questions about the product",
+    "resultsLead": "Our own clients, photographed in the salon before and after HUFFS."
+  },
+  "team": {
+    "eyebrow": "Specialists",
+    "title": "The people our guests mention by name.",
+    "lead": "Every name here comes from a guest's own review.",
+    "approval": "Team details are being confirmed with each specialist.",
+    "crafts": "Known for"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "In our guests' own words.",
+    "lead": "Verbatim from Google. Trimmed for length, never edited.",
+    "filterLabel": "Filter reviews by treatment",
+    "localGuide": "Local Guide",
+    "fromGoogle": "Google review",
+    "count": "{count} reviews",
+    "onGoogle": "{branch} on Google"
+  },
+  "branches": {
+    "eyebrow": "Branches",
+    "title": "Two branches, one booking line.",
+    "lead": "Sheikh Zayed and Zamalek. Tell us which one when you book.",
+    "hours": "Opening hours",
+    "closed": "Closed",
+    "address": "Address",
+    "mapConsent": "The map loads from Google when you press the button.",
+    "mapTitle": "Map of Moscow Colors {branch}",
+    "call": "Call this branch"
+  },
+  "instagram": {
+    "eyebrow": "Instagram",
+    "title": "Recent work, as posted.",
+    "lead": "{followers} people follow along on {handle}.",
+    "postAlt": "Instagram post: {alt}"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before you book."
+  },
+  "services": {
+    "eyebrow": "Treatments",
+    "title": "Every treatment we offer.",
+    "lead": "Grouped the way guests ask for them. Prices and timings are confirmed when you book.",
+    "includes": "What's included",
+    "specialists": "Who to ask for",
+    "guestsSay": "What guests say",
+    "priceOnRequest": "Price confirmed when you book",
+    "related": "More in {category}",
+    "whatsappText": "Hello Moscow Colors, I'd like to book: {service}.",
+    "bookThis": "Book this treatment",
+    "allIn": "All {category} treatments"
+  },
+  "book": {
+    "eyebrow": "Book",
+    "title": "Call or message. That's it.",
+    "lead": "Tell us the treatment, the branch and a time that suits you. We'll confirm.",
+    "callTitle": "Call us",
+    "callBody": "Speak to our reception during opening hours.",
+    "waTitle": "WhatsApp",
+    "waBody": "Send the treatment, the branch and a time that suits you.",
+    "safety": "Stay safe",
+    "safetyBody": "If someone contacts you from another number and asks for a transfer in our name, message us on the official line first."
+  },
+  "policy": {
+    "eyebrow": "Policy",
+    "title": "Booking & deposit policy.",
+    "lead": "Clear terms, so there are no surprises.",
+    "pending": "Our full policy is being finalised. Until it's published here, ask us on the official line about deposits, changes and cancellations before you book.",
+    "sections": {
+      "booking": "Booking",
+      "deposits": "Deposits",
+      "changes": "Changes & cancellations",
+      "lateness": "Arriving late"
+    },
+    "lastUpdated": "Last updated",
+    "beingFinalised": "Being finalised",
+    "covers": "This page will cover"
+  },
+  "footer": {
+    "tagline": "Beauty lounge & spa in Zamalek and Sheikh Zayed.",
+    "visit": "Visit",
+    "explore": "Explore",
+    "follow": "Follow",
+    "glass": "Glass",
+    "glassClear": "Clear",
+    "glassTinted": "Tinted",
+    "theme": "Theme",
+    "themeSystem": "Auto",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "rights": "© {year} Moscow Colors Beauty Lounge & Spa",
+    "huffsNote": "HUFFS is sold on huffs.net."
+  },
+  "notFound": {
+    "title": "This page isn't here.",
+    "lead": "It may have moved. The treatments and booking line are a tap away.",
+    "home": "Back to home",
+    "services": "See treatments"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  }
+}

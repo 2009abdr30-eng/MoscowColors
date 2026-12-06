@@ -1,0 +1,1538 @@
+[
+  {
+    "url": "/en",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 106
+      }
+    ]
+  },
+  {
+    "url": "/en/services",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/en/services/moroccan-bath",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 35
+      }
+    ]
+  },
+  {
+    "url": "/en/services/permanent-makeup",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 33
+      }
+    ]
+  },
+  {
+    "url": "/en/spa",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/hair",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/skin",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/brows-lips",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/huffs",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 39
+      }
+    ]
+  },
+  {
+    "url": "/en/team",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 113
+      }
+    ]
+  },
+  {
+    "url": "/en/branches",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 28
+      }
+    ]
+  },
+  {
+    "url": "/en/branches/zamalek",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 27
+      }
+    ]
+  },
+  {
+    "url": "/en/reviews",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 25
+      }
+    ]
+  },
+  {
+    "url": "/en/book",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/en/policy",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/en/does-not-exist",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 16
+      }
+    ]
+  },
+  {
+    "url": "/ar",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 108
+      }
+    ]
+  },
+  {
+    "url": "/ar/services",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/moroccan-bath",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 35
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/permanent-makeup",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 33
+      }
+    ]
+  },
+  {
+    "url": "/ar/spa",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/hair",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/skin",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/brows-lips",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/huffs",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 40
+      }
+    ]
+  },
+  {
+    "url": "/ar/team",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 113
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 28
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches/zamalek",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 27
+      }
+    ]
+  },
+  {
+    "url": "/ar/reviews",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 25
+      }
+    ]
+  },
+  {
+    "url": "/ar/book",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/ar/policy",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/ar/does-not-exist",
+    "width": 1280,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 16
+      }
+    ]
+  },
+  {
+    "url": "/en",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 107
+      }
+    ]
+  },
+  {
+    "url": "/en/services",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/en/services/moroccan-bath",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 35
+      }
+    ]
+  },
+  {
+    "url": "/en/services/permanent-makeup",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 33
+      }
+    ]
+  },
+  {
+    "url": "/en/spa",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/hair",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/skin",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/brows-lips",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/huffs",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 39
+      }
+    ]
+  },
+  {
+    "url": "/en/team",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 113
+      }
+    ]
+  },
+  {
+    "url": "/en/branches",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 28
+      }
+    ]
+  },
+  {
+    "url": "/en/branches/zamalek",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 27
+      }
+    ]
+  },
+  {
+    "url": "/en/reviews",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 25
+      }
+    ]
+  },
+  {
+    "url": "/en/book",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/en/policy",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/en/does-not-exist",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 16
+      }
+    ]
+  },
+  {
+    "url": "/ar",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 108
+      }
+    ]
+  },
+  {
+    "url": "/ar/services",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/moroccan-bath",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 35
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/permanent-makeup",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 33
+      }
+    ]
+  },
+  {
+    "url": "/ar/spa",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/hair",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/skin",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/brows-lips",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/ar/huffs",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 40
+      }
+    ]
+  },
+  {
+    "url": "/ar/team",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 113
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 28
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches/zamalek",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 27
+      }
+    ]
+  },
+  {
+    "url": "/ar/reviews",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 25
+      }
+    ]
+  },
+  {
+    "url": "/ar/book",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/ar/policy",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 21
+      }
+    ]
+  },
+  {
+    "url": "/ar/does-not-exist",
+    "width": 1280,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 16
+      }
+    ]
+  },
+  {
+    "url": "/en",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 104
+      }
+    ]
+  },
+  {
+    "url": "/en/services",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 18
+      }
+    ]
+  },
+  {
+    "url": "/en/services/moroccan-bath",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 34
+      }
+    ]
+  },
+  {
+    "url": "/en/services/permanent-makeup",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 32
+      }
+    ]
+  },
+  {
+    "url": "/en/spa",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/hair",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/skin",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/brows-lips",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/huffs",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 36
+      }
+    ]
+  },
+  {
+    "url": "/en/team",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 110
+      }
+    ]
+  },
+  {
+    "url": "/en/branches",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 25
+      }
+    ]
+  },
+  {
+    "url": "/en/branches/zamalek",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 24
+      }
+    ]
+  },
+  {
+    "url": "/en/reviews",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/book",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 18
+      }
+    ]
+  },
+  {
+    "url": "/en/policy",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 18
+      }
+    ]
+  },
+  {
+    "url": "/en/does-not-exist",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 65
+      }
+    ]
+  },
+  {
+    "url": "/ar/services",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/moroccan-bath",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 20
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/permanent-makeup",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/ar/spa",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/hair",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 12
+      }
+    ]
+  },
+  {
+    "url": "/ar/skin",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/brows-lips",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 12
+      }
+    ]
+  },
+  {
+    "url": "/ar/huffs",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 15
+      }
+    ]
+  },
+  {
+    "url": "/ar/team",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 58
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches/zamalek",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar/reviews",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar/book",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/policy",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ]
+  },
+  {
+    "url": "/ar/does-not-exist",
+    "width": 390,
+    "scheme": "light",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 14
+      }
+    ]
+  },
+  {
+    "url": "/en",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 104
+      }
+    ]
+  },
+  {
+    "url": "/en/services",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 18
+      }
+    ]
+  },
+  {
+    "url": "/en/services/moroccan-bath",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 34
+      }
+    ]
+  },
+  {
+    "url": "/en/services/permanent-makeup",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 32
+      }
+    ]
+  },
+  {
+    "url": "/en/spa",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/hair",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/skin",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/brows-lips",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/en/huffs",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 36
+      }
+    ]
+  },
+  {
+    "url": "/en/team",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 110
+      }
+    ]
+  },
+  {
+    "url": "/en/branches",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 25
+      }
+    ]
+  },
+  {
+    "url": "/en/branches/zamalek",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 24
+      }
+    ]
+  },
+  {
+    "url": "/en/reviews",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "url": "/en/book",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 18
+      }
+    ]
+  },
+  {
+    "url": "/en/policy",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 18
+      }
+    ]
+  },
+  {
+    "url": "/en/does-not-exist",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 65
+      }
+    ]
+  },
+  {
+    "url": "/ar/services",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/moroccan-bath",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 20
+      }
+    ]
+  },
+  {
+    "url": "/ar/services/permanent-makeup",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  },
+  {
+    "url": "/ar/spa",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/hair",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 12
+      }
+    ]
+  },
+  {
+    "url": "/ar/skin",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/brows-lips",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 12
+      }
+    ]
+  },
+  {
+    "url": "/ar/huffs",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 15
+      }
+    ]
+  },
+  {
+    "url": "/ar/team",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 58
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar/branches/zamalek",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar/reviews",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "url": "/ar/book",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "url": "/ar/policy",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ]
+  },
+  {
+    "url": "/ar/does-not-exist",
+    "width": 390,
+    "scheme": "dark",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 14
+      }
+    ]
+  }
+]

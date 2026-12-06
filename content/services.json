@@ -1,0 +1,646 @@
+{
+  "categories": [
+    {
+      "slug": "spa",
+      "route": "/spa",
+      "name": {
+        "en": "Spa & Body",
+        "ar": "سبا وجسم"
+      },
+      "short": {
+        "en": "Spa",
+        "ar": "سبا"
+      },
+      "intro": {
+        "en": "Moroccan bath, massage and the Aqua rituals guests ask for by name.",
+        "ar": "الحمام المغربي والمساج وطقوس الأكوا التي يطلبها ضيوفنا بالاسم."
+      }
+    },
+    {
+      "slug": "hair",
+      "route": "/hair",
+      "name": {
+        "en": "Hair",
+        "ar": "الشعر"
+      },
+      "short": {
+        "en": "Hair",
+        "ar": "شعر"
+      },
+      "intro": {
+        "en": "Treatments, cuts, styling and extensions, including our own HUFFS formula.",
+        "ar": "علاجات وقص وتصفيف ووصلات، ومنها تركيبتنا الخاصة HUFFS."
+      }
+    },
+    {
+      "slug": "skin",
+      "route": "/skin",
+      "name": {
+        "en": "Skin",
+        "ar": "البشرة"
+      },
+      "short": {
+        "en": "Skin",
+        "ar": "بشرة"
+      },
+      "intro": {
+        "en": "Deep facials, HydraFacial and back cleansing.",
+        "ar": "تنظيف عميق للبشرة، هيدرافيشال وتنظيف الظهر."
+      }
+    },
+    {
+      "slug": "brows-lips",
+      "route": "/brows-lips",
+      "name": {
+        "en": "Brows, Lips & Eyes",
+        "ar": "الحواجب والشفاه والعيون"
+      },
+      "short": {
+        "en": "Brows & Lips",
+        "ar": "حواجب وشفاه"
+      },
+      "intro": {
+        "en": "Permanent makeup, lashes and removal, led by Rania Refaat.",
+        "ar": "مكياج دائم ورموش وإزالة، بإشراف رانيا رفعت."
+      }
+    },
+    {
+      "slug": "nails",
+      "route": "/services#nails",
+      "name": {
+        "en": "Nails",
+        "ar": "الأظافر"
+      },
+      "short": {
+        "en": "Nails",
+        "ar": "أظافر"
+      },
+      "intro": {
+        "en": "Manicure and pedicure.",
+        "ar": "مانيكير وباديكير."
+      }
+    }
+  ],
+  "services": [
+    {
+      "slug": "moroccan-bath",
+      "category": "spa",
+      "signature": true,
+      "name": {
+        "en": "Moroccan Bath",
+        "ar": "الحمام المغربي"
+      },
+      "summary": {
+        "en": "The treatment guests mention most. Steam, scrub and a slow, careful finish.",
+        "ar": "أكثر علاج يذكره ضيوفنا. بخار وتقشير ولمسة أخيرة هادئة."
+      },
+      "details": {
+        "en": "Guests describe the bath as the most relaxing part of their visit, often paired with a scalp massage. Our Instagram shows a clove and rose-petal scrub prepared in house.",
+        "ar": "يصف الضيوف الحمام بأنه أكثر لحظات الزيارة استرخاءً، وغالبًا مع مساج لفروة الرأس. يظهر على إنستجرام مقشّر القرنفل وبتلات الورد المحضّر لدينا."
+      },
+      "includes": [],
+      "specialists": [
+        "farah",
+        "ghaliaa"
+      ],
+      "reviewTags": [
+        "moroccan-bath"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-moroccan-bath",
+      "source": "Google reviews (33 mention 'moroccan bath' on the Zamalek listing, 18 on Zayed); Instagram post DgYGMdrovij (scrub text overlay)",
+      "verified": false
+    },
+    {
+      "slug": "divine-aqua-therapy",
+      "category": "spa",
+      "signature": true,
+      "name": {
+        "en": "Divine Aqua Therapy",
+        "ar": "ديفاين أكوا ثيرابي"
+      },
+      "summary": {
+        "en": "Our signature package: a full-body massage, then hair and face masks with steam.",
+        "ar": "باقتنا المميزة: مساج كامل للجسم ثم ماسكات للشعر والوجه مع البخار."
+      },
+      "details": {
+        "en": "Built around water and warmth. Guests often book it with the Moroccan Bath.",
+        "ar": "تجربة قائمة على الماء والدفء، وكثيرًا ما يحجزها الضيوف مع الحمام المغربي."
+      },
+      "includes": [
+        {
+          "en": "Full-body massage",
+          "ar": "مساج كامل للجسم"
+        },
+        {
+          "en": "Hair mask with steam",
+          "ar": "ماسك للشعر مع البخار"
+        },
+        {
+          "en": "Face mask",
+          "ar": "ماسك للوجه"
+        }
+      ],
+      "specialists": [
+        "merna"
+      ],
+      "reviewTags": [
+        "aqua"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-divine-aqua-therapy",
+      "source": "Brief §3.1 (pre-extracted from Google reviews)",
+      "verified": false
+    },
+    {
+      "slug": "diamond-asmr",
+      "category": "spa",
+      "name": {
+        "en": "Diamond ASMR Package",
+        "ar": "باقة دايموند ASMR"
+      },
+      "summary": {
+        "en": "A quiet, sound-led relaxation package.",
+        "ar": "باقة استرخاء هادئة تعتمد على الأصوات."
+      },
+      "details": {
+        "en": "TODO_OWNER: describe what the Diamond ASMR package includes.",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-diamond-asmr",
+      "source": "Brief §3.1 (named in Google reviews)",
+      "verified": false
+    },
+    {
+      "slug": "massage",
+      "category": "spa",
+      "name": {
+        "en": "Massage",
+        "ar": "المساج"
+      },
+      "summary": {
+        "en": "Anti-stress, full body, head-neck-shoulder and scalp.",
+        "ar": "مساج مضاد للتوتر، كامل للجسم، للرأس والرقبة والكتفين، ولفروة الرأس."
+      },
+      "details": {
+        "en": "Choose the focus when you book. Guests single out the scalp massage.",
+        "ar": "اختاري نوع المساج عند الحجز. يشيد الضيوف بمساج فروة الرأس بشكل خاص."
+      },
+      "includes": [
+        {
+          "en": "Anti-stress massage",
+          "ar": "مساج مضاد للتوتر"
+        },
+        {
+          "en": "Full-body massage",
+          "ar": "مساج كامل للجسم"
+        },
+        {
+          "en": "Head, neck & shoulders",
+          "ar": "الرأس والرقبة والكتفان"
+        },
+        {
+          "en": "Scalp massage",
+          "ar": "مساج فروة الرأس"
+        }
+      ],
+      "specialists": [
+        "merna",
+        "nathalie",
+        "michelle",
+        "linda",
+        "farah"
+      ],
+      "reviewTags": [
+        "massage",
+        "scalp"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-massage",
+      "source": "Brief §3.1; Google reviews (26 mention 'massage' on the Zamalek listing)",
+      "verified": false
+    },
+    {
+      "slug": "aqua-hair-spa",
+      "category": "spa",
+      "name": {
+        "en": "Aqua Hair Spa",
+        "ar": "أكوا سبا للشعر"
+      },
+      "summary": {
+        "en": "A water-led ritual for the hair and scalp.",
+        "ar": "طقس قائم على الماء للشعر وفروة الرأس."
+      },
+      "details": {
+        "en": "TODO_OWNER: describe the Aqua hair spa steps.",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "merna"
+      ],
+      "reviewTags": [
+        "aqua"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-aqua-hair-spa",
+      "source": "Brief §3.1",
+      "verified": false
+    },
+    {
+      "slug": "waxing",
+      "category": "spa",
+      "name": {
+        "en": "Waxing",
+        "ar": "إزالة الشعر بالشمع"
+      },
+      "summary": {
+        "en": "Face and body waxing.",
+        "ar": "إزالة الشعر بالشمع للوجه والجسم."
+      },
+      "details": {
+        "en": "TODO_OWNER: list the areas offered.",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-waxing",
+      "source": "Brief §3.1",
+      "verified": false
+    },
+    {
+      "slug": "hair-treatments",
+      "category": "hair",
+      "name": {
+        "en": "Hair Treatments",
+        "ar": "علاجات الشعر"
+      },
+      "summary": {
+        "en": "Smoothing, lissage brésilien, argan and HUFFS treatments.",
+        "ar": "تمليس، ليساج برازيلي، علاج بالأرجان وعلاج HUFFS."
+      },
+      "details": {
+        "en": "Regulars say the treatments leave their hair healthy, without the fall or damage they had elsewhere.",
+        "ar": "يقول عملاؤنا الدائمون إن العلاجات تترك شعرهم صحيًا، دون التساقط أو التلف الذي عانوه في أماكن أخرى."
+      },
+      "includes": [
+        {
+          "en": "Smoothing / lissage brésilien",
+          "ar": "تمليس / ليساج برازيلي"
+        },
+        {
+          "en": "Argan treatment",
+          "ar": "علاج بزيت الأرجان"
+        },
+        {
+          "en": "HUFFS treatment",
+          "ar": "علاج HUFFS"
+        }
+      ],
+      "specialists": [
+        "hagar",
+        "asmaa",
+        "sanaa"
+      ],
+      "reviewTags": [
+        "hair"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "huffs:before-after-res_2",
+      "source": "Brief §3.1; Google reviews (28 mention 'hair treatment' on the Zayed listing)",
+      "verified": false
+    },
+    {
+      "slug": "haircut",
+      "category": "hair",
+      "name": {
+        "en": "Haircut",
+        "ar": "قص الشعر"
+      },
+      "summary": {
+        "en": "Cuts shaped to your hair and routine.",
+        "ar": "قصّات تناسب شعرك وروتينك."
+      },
+      "details": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "sanaa"
+      ],
+      "reviewTags": [
+        "hair"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-haircut",
+      "source": "Brief §3.1",
+      "verified": false
+    },
+    {
+      "slug": "blow-dry-styling",
+      "category": "hair",
+      "name": {
+        "en": "Blow-dry & Styling",
+        "ar": "سشوار وتصفيف"
+      },
+      "summary": {
+        "en": "Blow-dry and styling for every day or an occasion.",
+        "ar": "سشوار وتصفيف لكل يوم أو لمناسبة."
+      },
+      "details": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "hashim"
+      ],
+      "reviewTags": [
+        "hair"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "ig-01",
+      "source": "Brief §3.1",
+      "verified": false,
+      "imageFocus": "50% 14%"
+    },
+    {
+      "slug": "hair-extensions",
+      "category": "hair",
+      "name": {
+        "en": "Hair Extensions",
+        "ar": "وصلات الشعر"
+      },
+      "summary": {
+        "en": "Length and volume, matched to your own hair.",
+        "ar": "طول وكثافة بلون يطابق شعرك."
+      },
+      "details": {
+        "en": "TODO_OWNER: methods and hair types used.",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "turky"
+      ],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-hair-extensions",
+      "source": "Brief §3.1; Instagram highlight 'Hair Extensions'",
+      "verified": false
+    },
+    {
+      "slug": "deep-facial",
+      "category": "skin",
+      "name": {
+        "en": "Deep Facial",
+        "ar": "تنظيف بشرة عميق"
+      },
+      "summary": {
+        "en": "A thorough cleanse for clearer, calmer skin.",
+        "ar": "تنظيف شامل لبشرة أنقى وأهدأ."
+      },
+      "details": {
+        "en": "TODO_OWNER: steps and suitable skin types.",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "hasnaa",
+        "basma"
+      ],
+      "reviewTags": [
+        "facial"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-deep-facial",
+      "source": "Brief §3.1; Instagram highlight 'FACIAL'",
+      "verified": false
+    },
+    {
+      "slug": "hydrafacial",
+      "category": "skin",
+      "name": {
+        "en": "HydraFacial",
+        "ar": "هيدرافيشال"
+      },
+      "summary": {
+        "en": "Cleansing and hydration in one session.",
+        "ar": "تنظيف وترطيب في جلسة واحدة."
+      },
+      "details": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "nada"
+      ],
+      "reviewTags": [
+        "facial"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-hydrafacial",
+      "source": "Brief §3.1",
+      "verified": false
+    },
+    {
+      "slug": "back-cleansing",
+      "category": "skin",
+      "name": {
+        "en": "Back Cleansing",
+        "ar": "تنظيف الظهر"
+      },
+      "summary": {
+        "en": "Back cleansing with dermaplaning and masks.",
+        "ar": "تنظيف الظهر مع الديرمابلانينج والماسكات."
+      },
+      "details": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [
+        {
+          "en": "Dermaplaning",
+          "ar": "ديرمابلانينج"
+        },
+        {
+          "en": "Masks",
+          "ar": "ماسكات"
+        }
+      ],
+      "specialists": [],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-back-cleansing",
+      "source": "Brief §3.1",
+      "verified": false
+    },
+    {
+      "slug": "permanent-makeup",
+      "category": "brows-lips",
+      "signature": true,
+      "name": {
+        "en": "Permanent Makeup by Rania",
+        "ar": "المكياج الدائم مع رانيا"
+      },
+      "summary": {
+        "en": "Brows, lip colour and eyeliner by Rania Refaat. Some clients fly in for it.",
+        "ar": "حواجب ولون شفاه وآيلاينر مع رانيا رفعت. بعض العميلات يسافرن خصيصًا لأجله."
+      },
+      "details": {
+        "en": "Clients describe honest advice, careful hygiene and natural colour, with after-care they can follow.",
+        "ar": "تصف العميلات نصيحة صادقة، ونظافة دقيقة، وألوانًا طبيعية، مع عناية لاحقة سهلة الاتباع."
+      },
+      "includes": [
+        {
+          "en": "Brows",
+          "ar": "الحواجب"
+        },
+        {
+          "en": "Lip colour / lip blush",
+          "ar": "لون الشفاه / لب بلاش"
+        },
+        {
+          "en": "Eyeliner",
+          "ar": "آيلاينر"
+        }
+      ],
+      "specialists": [
+        "rania",
+        "elly"
+      ],
+      "reviewTags": [
+        "pmu",
+        "Rania"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-permanent-makeup",
+      "source": "Brief §3.1; Instagram bio ('lip tint'); Google reviews",
+      "verified": false
+    },
+    {
+      "slug": "lash-extensions",
+      "category": "brows-lips",
+      "name": {
+        "en": "Lash Extensions",
+        "ar": "تركيب رموش"
+      },
+      "summary": {
+        "en": "Lash extensions that clients come back for, again and again.",
+        "ar": "رموش تعود إليها العميلات مرة بعد مرة."
+      },
+      "details": {
+        "en": "TODO_OWNER: styles offered and refill timing.",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [
+        "rania"
+      ],
+      "reviewTags": [
+        "lashes"
+      ],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-lash-extensions",
+      "source": "Brief §3.1; Google review by Rachel F.",
+      "verified": false
+    },
+    {
+      "slug": "lash-brow-lift",
+      "category": "brows-lips",
+      "name": {
+        "en": "Lash & Brow Lift",
+        "ar": "رفع الرموش والحواجب"
+      },
+      "summary": {
+        "en": "Lift and shape for your natural lashes and brows.",
+        "ar": "رفع وتشكيل للرموش والحواجب الطبيعية."
+      },
+      "details": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-lash-brow-lift",
+      "source": "Instagram bio (@moscowcolors): 'lash & brow lift'",
+      "verified": false
+    },
+    {
+      "slug": "pmu-removal",
+      "category": "brows-lips",
+      "name": {
+        "en": "PMU & Tattoo Removal",
+        "ar": "إزالة المكياج الدائم والتاتو"
+      },
+      "summary": {
+        "en": "Removal of old brow and liner work with Rejuvi, over several sessions.",
+        "ar": "إزالة الحواجب والآيلاينر القديم باستخدام Rejuvi على عدة جلسات."
+      },
+      "details": {
+        "en": "Our Instagram documents results session by session. Ask for a consultation first.",
+        "ar": "نوثّق النتائج جلسة بجلسة على إنستجرام. اطلبي استشارة أولًا."
+      },
+      "includes": [],
+      "specialists": [
+        "rania"
+      ],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-pmu-removal",
+      "source": "Brief §3.1; Instagram highlights 'REMOVAL'; posts Dgj_tFdMb-p, DgSQU9DoCRc",
+      "verified": false
+    },
+    {
+      "slug": "manicure-pedicure",
+      "category": "nails",
+      "name": {
+        "en": "Manicure & Pedicure",
+        "ar": "مانيكير وباديكير"
+      },
+      "summary": {
+        "en": "Clean, careful hand and foot care.",
+        "ar": "عناية نظيفة ودقيقة باليدين والقدمين."
+      },
+      "details": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "includes": [],
+      "specialists": [],
+      "reviewTags": [],
+      "price": "TODO_OWNER",
+      "duration": "TODO_OWNER",
+      "image": "svc-manicure-pedicure",
+      "source": "Brief §3.1",
+      "verified": false
+    }
+  ]
+}

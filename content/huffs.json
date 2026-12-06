@@ -1,0 +1,203 @@
+{
+  "fetchedAt": "2026-12-05",
+  "source": "https://huffs.net (home), https://huffs.net/products.json, https://huffs.net/pages/how-to-use, read in a browser",
+  "verified": true,
+  "productTitle": "HUFFS Professional Hair Treatment – Repair & Nourishing Formula",
+  "productUrl": "https://huffs.net/products/huffs-professional-hair-treatment-repair-nourishing-formula",
+  "storeUrl": "https://huffs.net",
+  "howToUrl": "https://huffs.net/pages/how-to-use",
+  "tagline": {
+    "en": "Professional Care For Everyday Hair",
+    "ar": "عناية احترافية لشعرك كل يوم"
+  },
+  "claim": {
+    "en": "Egypt's First Ministry-Approved Formula",
+    "ar": "أول تركيبة معتمدة من الوزارة في مصر",
+    "note": "Quoted exactly as huffs.net states it. Do not extend. TODO_OWNER: Arabic wording should match the owner's own Arabic claim."
+  },
+  "currency": "EGP",
+  "variants": [
+    {
+      "title": "Medium (500ml)",
+      "size": "500 ml",
+      "price": 2900,
+      "available": true,
+      "image": "huffs:product-500ml"
+    },
+    {
+      "title": "Large (1000ml)",
+      "size": "1000 ml",
+      "price": 5000,
+      "available": true,
+      "image": "huffs:product-1000ml"
+    }
+  ],
+  "fromPrice": 2900,
+  "priceNote": "Prices confirmed live from huffs.net/products.json on 2026-12-05. Re-check before launch; the page always links to huffs.net for the current price.",
+  "keyPoints": [
+    {
+      "en": "Enriched with nourishing oils and argan oil",
+      "ar": "غنية بالزيوت المغذية وزيت الأرجان"
+    },
+    {
+      "en": "100% formaldehyde-free",
+      "ar": "خالية تمامًا من الفورمالديهايد"
+    },
+    {
+      "en": "For hair stressed by chemicals, colour or over-processing",
+      "ar": "للشعر المتعب من الكيماويات والصبغة والمعالجات المتكررة"
+    },
+    {
+      "en": "Shine and softness you can see",
+      "ar": "لمعان ونعومة واضحان"
+    }
+  ],
+  "routines": {
+    "salon": {
+      "label": {
+        "en": "Salon",
+        "ar": "في الصالون"
+      },
+      "title": {
+        "en": "Salon routine",
+        "ar": "روتين الصالون"
+      },
+      "promise": {
+        "en": "Keeps your hair straight, shiny and frizz-free for months.",
+        "ar": "يحافظ على شعرك مفرودًا ولامعًا وخاليًا من الهيشان لشهور."
+      },
+      "steps": [
+        {
+          "en": "Deep-cleansing wash",
+          "ar": "غسل بشامبو منظف عميق"
+        },
+        {
+          "en": "Apply section by section, 1–2 cm from the scalp",
+          "ar": "التوزيع على أقسام، على بعد ١–٢ سم من فروة الرأس"
+        },
+        {
+          "en": "Process 30–60 minutes, by hair type",
+          "ar": "ترك المنتج من ٣٠ إلى ٦٠ دقيقة حسب نوع الشعر"
+        },
+        {
+          "en": "Half-rinse, leaving about 50% on the hair",
+          "ar": "شطف جزئي مع ترك نحو ٥٠٪ من المنتج"
+        },
+        {
+          "en": "Blow-dry until 100% dry",
+          "ar": "تجفيف كامل بالسشوار"
+        },
+        {
+          "en": "Seal with a flat iron in thin sections",
+          "ar": "تثبيت بالمكواة على خصلات رفيعة"
+        },
+        {
+          "en": "Cool down for 30 minutes",
+          "ar": "ترك الشعر يبرد ٣٠ دقيقة"
+        },
+        {
+          "en": "Sulfate-free wash",
+          "ar": "غسل بشامبو خالٍ من الكبريتات"
+        },
+        {
+          "en": "Final blow-dry",
+          "ar": "سشوار نهائي"
+        }
+      ],
+      "note": {
+        "en": "For licensed hair technicians only. Done for you in our salons.",
+        "ar": "مخصص لخبراء الشعر المرخّصين فقط. ننفذه لكِ في صالوناتنا."
+      }
+    },
+    "home": {
+      "label": {
+        "en": "At home",
+        "ar": "في المنزل"
+      },
+      "title": {
+        "en": "At-home routine",
+        "ar": "الروتين المنزلي"
+      },
+      "promise": {
+        "en": "Moisturizes, repairs heat damage and leaves hair soft in 20 minutes.",
+        "ar": "يرطب ويصلح تلف الحرارة ويترك الشعر ناعمًا خلال ٢٠ دقيقة."
+      },
+      "steps": [
+        {
+          "en": "Start with clean, towel-dried hair",
+          "ar": "ابدئي بشعر نظيف ومجفف بالمنشفة"
+        },
+        {
+          "en": "Apply a moderate amount to mid-lengths and ends",
+          "ar": "ضعي كمية معتدلة على منتصف الشعر والأطراف"
+        },
+        {
+          "en": "Comb through section by section",
+          "ar": "وزّعيه بالمشط على أقسام"
+        },
+        {
+          "en": "Leave 15–30 minutes, by hair type",
+          "ar": "اتركيه من ١٥ إلى ٣٠ دقيقة حسب نوع الشعر"
+        },
+        {
+          "en": "Half-rinse, then blow-dry fully",
+          "ar": "شطف جزئي ثم تجفيف كامل بالسشوار"
+        },
+        {
+          "en": "Smooth with a brush to seal",
+          "ar": "تنعيم بالفرشاة للتثبيت"
+        },
+        {
+          "en": "Rinse clear and style",
+          "ar": "اشطفي جيدًا ثم صففي شعرك"
+        }
+      ],
+      "note": {
+        "en": "Do not exceed 30 minutes. Keep away from eyes.",
+        "ar": "لا تتجاوزي ٣٠ دقيقة. تجنبي ملامسة العينين."
+      }
+    }
+  },
+  "storePromises": [
+    {
+      "en": "100% genuine product guarantee",
+      "ar": "ضمان منتج أصلي ١٠٠٪"
+    },
+    {
+      "en": "On-time, fast delivery",
+      "ar": "توصيل سريع في الموعد"
+    },
+    {
+      "en": "24/7 support",
+      "ar": "دعم على مدار الساعة"
+    }
+  ],
+  "contact": {
+    "phoneDisplay": "+20 155 789 6079",
+    "tel": "tel:+201557896079",
+    "email": "info@huffs.net",
+    "note": "Product orders only. Salon bookings use the official booking line."
+  },
+  "beforeAfter": [
+    {
+      "id": "res_1",
+      "file": "user-provided:huffs-ba-1",
+      "consent": "TODO_OWNER: confirm client consent for web use"
+    },
+    {
+      "id": "res_2",
+      "file": "user-provided:huffs-ba-2",
+      "consent": "TODO_OWNER"
+    },
+    {
+      "id": "res_3",
+      "file": "user-provided:huffs-ba-3",
+      "consent": "TODO_OWNER"
+    },
+    {
+      "id": "res_4",
+      "file": "user-provided:huffs-ba-4",
+      "consent": "TODO_OWNER"
+    }
+  ]
+}

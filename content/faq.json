@@ -1,0 +1,129 @@
+{
+  "note": "Only items with verified:true or a real answer render. Items whose answer starts with TODO_OWNER stay hidden until the owner answers them.",
+  "items": [
+    {
+      "id": "how-to-book",
+      "q": {
+        "en": "How do I book?",
+        "ar": "كيف أحجز؟"
+      },
+      "a": {
+        "en": "Call or message us on WhatsApp at +20 112 207 5533. Tell us the treatment, the branch and a time that suits you, and we'll confirm.",
+        "ar": "اتصلي بنا أو راسلينا على واتساب على الرقم ‎+20 112 207 5533‎. أخبرينا بالعلاج والفرع والوقت المناسب لكِ، وسنؤكد الموعد."
+      },
+      "verified": true
+    },
+    {
+      "id": "hours",
+      "q": {
+        "en": "When are you open?",
+        "ar": "ما مواعيد العمل؟"
+      },
+      "a": {
+        "en": "Every day except Sunday. Sheikh Zayed is open 11:00–20:30 and Zamalek 11:00–20:00.",
+        "ar": "كل يوم ما عدا الأحد. فرع الشيخ زايد من ١١ صباحًا إلى ٨:٣٠ مساءً، وفرع الزمالك من ١١ صباحًا إلى ٨ مساءً."
+      },
+      "source": "Google Maps, fetched 2026-12-05",
+      "verified": true
+    },
+    {
+      "id": "branches",
+      "q": {
+        "en": "Where are your branches?",
+        "ar": "أين فروعكم؟"
+      },
+      "a": {
+        "en": "Sheikh Zayed, at 4MIX Mall, Gate 8, Beverly Hills, and Zamalek, at El Yamama Center on Taha Hussein Street.",
+        "ar": "الشيخ زايد في فور ميكس مول، بوابة ٨، بيفرلي هيلز، والزمالك في مركز اليمامة بشارع طه حسين."
+      },
+      "verified": true
+    },
+    {
+      "id": "official-number",
+      "q": {
+        "en": "Which number will contact me?",
+        "ar": "من أي رقم ستتواصلون معي؟"
+      },
+      "a": {
+        "en": "Our official booking line is +20 112 207 5533. If anyone asks you to transfer money in our name from another number, message us on this line first.",
+        "ar": "رقم الحجز الرسمي هو ‎+20 112 207 5533‎. إذا طلب منك أي شخص تحويل مال باسمنا من رقم آخر، راسلينا على هذا الرقم أولًا."
+      },
+      "todo": "TODO_OWNER: confirm before launch.",
+      "verified": false,
+      "render": true
+    },
+    {
+      "id": "huffs-home",
+      "q": {
+        "en": "Can I use HUFFS at home?",
+        "ar": "هل يمكنني استخدام HUFFS في المنزل؟"
+      },
+      "a": {
+        "en": "Yes. HUFFS has a salon routine and an at-home hydration routine of about 20 minutes. The full steps are on huffs.net.",
+        "ar": "نعم. لدى HUFFS روتين للصالون وروتين ترطيب منزلي يستغرق نحو ٢٠ دقيقة. الخطوات الكاملة على huffs.net."
+      },
+      "source": "huffs.net/pages/how-to-use, fetched 2026-12-05",
+      "verified": true
+    },
+    {
+      "id": "deposit",
+      "q": {
+        "en": "Do I need to pay a deposit?",
+        "ar": "هل أحتاج إلى دفع عربون؟"
+      },
+      "a": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "verified": false
+    },
+    {
+      "id": "cancel",
+      "q": {
+        "en": "How do I cancel or move a booking?",
+        "ar": "كيف ألغي أو أغيّر موعدي؟"
+      },
+      "a": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "verified": false
+    },
+    {
+      "id": "english",
+      "q": {
+        "en": "Do you speak English?",
+        "ar": "هل تتحدثون الإنجليزية؟"
+      },
+      "a": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "verified": false
+    },
+    {
+      "id": "pmu-healing",
+      "q": {
+        "en": "How long does permanent makeup take to heal?",
+        "ar": "كم يستغرق تعافي المكياج الدائم؟"
+      },
+      "a": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "verified": false
+    },
+    {
+      "id": "men",
+      "q": {
+        "en": "Do you welcome men?",
+        "ar": "هل تستقبلون الرجال؟"
+      },
+      "a": {
+        "en": "TODO_OWNER",
+        "ar": "TODO_OWNER"
+      },
+      "verified": false
+    }
+  ]
+}

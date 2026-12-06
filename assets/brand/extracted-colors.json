@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-05T13:39:05.378Z",
+  "note": "Dominant colours (k-means). Logo = Instagram avatar, 150px; the only logo file found publicly.",
+  "groups": {
+    "logo": [
+      {
+        "hex": "#f3f2ef",
+        "share": 0.781,
+        "oklch": "oklch(96.1% 0.004 91.4)"
+      },
+      {
+        "hex": "#d0c9be",
+        "share": 0.105,
+        "oklch": "oklch(83.8% 0.017 79.3)"
+      },
+      {
+        "hex": "#a78f6c",
+        "share": 0.064,
+        "oklch": "oklch(66.3% 0.057 76.9)"
+      },
+      {
+        "hex": "#faf9f8",
+        "share": 0.049,
+        "oklch": "oklch(98.3% 0.002 67.8)"
+      }
+    ],
+    "instagram": [
+      {
+        "hex": "#c18f77",
+        "share": 0.227,
+        "oklch": "oklch(69.2% 0.070 46.7)"
+      },
+      {
+        "hex": "#986b53",
+        "share": 0.209,
+        "oklch": "oklch(56.8% 0.068 49.0)"
+      },
+      {
+        "hex": "#5e473f",
+        "share": 0.187,
+        "oklch": "oklch(42.0% 0.034 40.0)"
+      },
+      {
+        "hex": "#d4bfb2",
+        "share": 0.155,
+        "oklch": "oklch(81.9% 0.030 53.9)"
+      },
+      {
+        "hex": "#2a1d1d",
+        "share": 0.125,
+        "oklch": "oklch(24.7% 0.021 18.6)"
+      },
+      {
+        "hex": "#f5f2f0",
+        "share": 0.097,
+        "oklch": "oklch(96.3% 0.004 56.4)"
+      }
+    ],
+    "huffs": [
+      {
+        "hex": "#f6f1ed",
+        "share": 0.348,
+        "oklch": "oklch(96.1% 0.008 61.5)"
+      },
+      {
+        "hex": "#e3ddd8",
+        "share": 0.197,
+        "oklch": "oklch(90.1% 0.009 62.6)"
+      },
+      {
+        "hex": "#d5ccc3",
+        "share": 0.191,
+        "oklch": "oklch(85.0% 0.016 67.6)"
+      },
+      {
+        "hex": "#c0b2a2",
+        "share": 0.133,
+        "oklch": "oklch(77.1% 0.027 71.1)"
+      },
+      {
+        "hex": "#a28c6c",
+        "share": 0.07,
+        "oklch": "oklch(65.2% 0.052 76.9)"
+      },
+      {
+        "hex": "#695927",
+        "share": 0.062,
+        "oklch": "oklch(46.9% 0.071 91.7)"
+      }
+    ]
+  }
+}

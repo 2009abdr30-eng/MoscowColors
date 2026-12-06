@@ -1,0 +1,55 @@
+{
+  "name": "Moscow Colors Beauty Lounge & Spa",
+  "shortName": "Moscow Colors",
+  "nameAr": "موسكو كالرز بيوتي لاونج آند سبا",
+  "founder": {
+    "name": "Rania Refaat",
+    "nameAr": "رانيا رفعت",
+    "role": { "en": "Founder", "ar": "المؤسِّسة" },
+    "source": "Instagram bio (@moscowcolors) and logo text 'by Rania Refaat'; Google reviews",
+    "verified": false
+  },
+  "booking": {
+    "phoneE164": "+201122075533",
+    "display": "+20 112 207 5533",
+    "tel": "tel:+201122075533",
+    "whatsapp": "https://wa.me/201122075533",
+    "source": "Brief (official WhatsApp booking link); same number listed on Google Maps (Zayed branch) and the Facebook page, fetched 2026-12-05",
+    "verified": true
+  },
+  "contactOnlyFromThisNumber": {
+    "en": "We will only contact you from this number.",
+    "ar": "لن نتواصل معك إلا من هذا الرقم.",
+    "todo": "TODO_OWNER: confirm this promise is true before launch. TikTok bio currently lists 3 numbers.",
+    "verified": false
+  },
+  "repliesIn": {
+    "en": "We reply in English & Arabic",
+    "ar": "نرد بالعربية والإنجليزية",
+    "todo": "TODO_OWNER: confirm English replies are available on WhatsApp.",
+    "verified": false
+  },
+  "otherNumbersSeenPublicly": {
+    "note": "Not displayed. Listed so the owner can decide which to retire.",
+    "numbers": [
+      { "number": "+20 101 432 4760", "where": "Google Maps (Zamalek listing), TikTok bio" },
+      { "number": "+20 103 184 7090", "where": "TikTok bio" }
+    ]
+  },
+  "certifications": {
+    "value": "TODO_OWNER",
+    "lead": "Instagram bio says 'internationally certified' with Egypt, USA and Russia flags. Not shown until the owner supplies certificate names.",
+    "verified": false
+  },
+  "yearsInBusiness": { "value": "TODO_OWNER", "verified": false },
+  "socials": {
+    "instagram": { "url": "https://www.instagram.com/moscowcolors/", "handle": "@moscowcolors", "followers": "219K", "fetchedAt": "2026-12-05", "verified": true },
+    "instagramPmu": { "url": "https://www.instagram.com/lipcolorbyraniarefaatt/", "handle": "@lipcolorbyraniarefaatt", "verified": true, "source": "Linked from @moscowcolors bio" },
+    "facebook": { "url": "https://web.facebook.com/moscowcolorsegypt/", "followers": "22K", "fetchedAt": "2026-12-05", "verified": true },
+    "tiktok": { "url": "https://www.tiktok.com/@moscowcolors", "followers": "27.6K", "fetchedAt": "2026-12-05", "verified": true }
+  },
+  "domain": {
+    "value": "TODO_OWNER",
+    "lead": "Facebook lists moscowcolors.com; it did not respond on 2026-12-05. The site uses NEXT_PUBLIC_SITE_URL until confirmed."
+  }
+}

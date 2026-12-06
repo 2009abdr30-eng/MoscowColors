@@ -1,0 +1,722 @@
+{
+ "logo": {
+  "width": 1340,
+  "height": 1340,
+  "widths": [
+   96,
+   160,
+   240,
+   320,
+   480
+  ],
+  "alpha": true,
+  "blur": "data:image/webp;base64,UklGRqYBAABXRUJQVlA4WAoAAAAQAAAAEwAAEwAAQUxQSOgAAAABgGPb2rHneX7bts1Yle2ktG2zsio7HTun01CSMsP4EIwgIiYA/jkDSRgMGlwmkiAw+AwKXeMYD5lMJuRvm1hkDEh+rQMmgvDsAJAqbXyrcmpaXTqzRCcn6eojef5ryLXDAqrsjtH1VHi549/aASkqF135J0W1jxcXNhp93cmwd3L8WXsZBwYBwbxQ0ImBuu+JxOMaBKJIq1KI/fXFi51shUSuERMglBlP1mW1hUyecCQvRQgIwLGF9RGf36pz+oKmsF9G4EqEHI/PpdLb7TaOQMgDIoLG4XT6LDGTUwXkiAiICKSISPivVlA4IJgAAADwAwCdASoUABQAPu1qrFEppaQiqAqpMB2JaAC3xBACIeA1MwG9mpoAAJ5fRR0rwEnk9fngBUSXFQ/eQ04nuEmrEN5OJFdWH3mR55h/y6M39NlbBN5vtgaApKlxJnvRm3lSNMDIDTTEKq/cW6vvnKazQvnNGkxtSqEa5ycfS0Pt/OQIqNWQfHt+RbWP6cLP9raS5k7BGYAAAA==",
+  "color": "#080808",
+  "alt": {
+   "en": "Moscow Colors Beauty & Spa by Rania Refaat logo",
+   "ar": "شعار موسكو كالرز للتجميل والسبا من رانيا رفعت"
+  },
+  "post": null,
+  "group": "brand"
+ },
+ "huffs-1000": {
+  "width": 2752,
+  "height": 1536,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2400
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABQAwCdASoUAAsAPu1iqU2ppaQiMAgBMB2JZwC7ACHgIHmaoAD+78N4eb3hvmh8SdLJuAAA",
+  "color": "#f8f8e8",
+  "alt": {
+   "en": "HUFFS Repair Formula hair treatment, 1000 ml jar",
+   "ar": "علاج الشعر HUFFS تركيبة الإصلاح، عبوة ١٠٠٠ مل"
+  },
+  "post": null,
+  "group": "product"
+ },
+ "huffs-500": {
+  "width": 2752,
+  "height": 1536,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2400
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABwAwCdASoUAAsAPu1iqU2ppaOiMAgBMB2JaQAAW+k6+khjagAA/u1HF9NupMkT4UMLZZki4KYiNaMAAAA=",
+  "color": "#e8e8e8",
+  "alt": {
+   "en": "HUFFS Repair Formula hair treatment, 500 ml jar",
+   "ar": "علاج الشعر HUFFS تركيبة الإصلاح، عبوة ٥٠٠ مل"
+  },
+  "post": null,
+  "group": "product"
+ },
+ "huffs-flatlay": {
+  "width": 1024,
+  "height": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoUABQAPu1ur1KppiQiqAgBMB2JYwC2+t8ltQq5Hlk11k3xheUMQyaPFmn0IwAAzBYwGfRlg2DxOE5u6x/TCgEim9uF0Lvlp/2zVZlO2KPclzY81fo8dEcqth1bgj3LLyD41kgme0A0mUCnduu2PlwhA6VzE+haNsF/FHMTdbdnlF18iZWxquP1mty2dausw+1qOdJnXXxzug4BUgMHHr5PkQFCeVbgAAA=",
+  "color": "#d8d8c8",
+  "alt": {
+   "en": "HUFFS 1000 ml jar on stone with frangipani flowers and argan nuts",
+   "ar": "عبوة HUFFS ١٠٠٠ مل على حجر مع زهور الفرانجيباني وثمار الأرجان"
+  },
+  "post": null,
+  "group": "product"
+ },
+ "huffs-cutout-1000": {
+  "width": 443,
+  "height": 874,
+  "widths": [
+   443
+  ],
+  "alpha": true,
+  "blur": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4WAoAAAAQAAAAEwAAJgAAQUxQSJIAAAABcFpt27IcmIHDUDCHLkFiBahEJ5Hcobu7O7/r9/5vgg/PETEBFk+o1lkcGEEU+et23CgFHdYkAlISjDdQIwDGXQCiYq2BgJQE682npJDQJdZo0AB2mGeMnzJinzH+XcwzRu9z+yfGv4t5yu0pzDNG12cM5qgRMB4EomLbh4CUgF6z3Z/unXlBlCRR4C/DXMBmAlZQOCCUAAAAUAYAnQEqFAAnAD7pZqVNqSYjIjAarVEgHQlnAM38FmH2zeoA8PvddwGEWlX+34IaJXx4LUAgyGIFDAAA/uct3iytQYLitxk8y0x92LF14jL5MY6vBhG63VJWKnz+yhp6nPEhiGJNp0ihzVm909ELxdKWdTapZ2H7QzAjHJvwNRHFOGT+r9v4YmDx5D+z711J1IAAAA==",
+  "color": "#d8d8d8",
+  "alt": {
+   "en": "HUFFS 1000 ml jar",
+   "ar": "عبوة HUFFS ١٠٠٠ مل"
+  },
+  "post": null,
+  "group": "product"
+ },
+ "huffs-cutout-500": {
+  "width": 409,
+  "height": 601,
+  "widths": [
+   409
+  ],
+  "alpha": true,
+  "blur": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4WAoAAAAQAAAAEwAAHAAAQUxQSJgAAAABgBzbtqqIIhWIwmNyGTOkiIIiBhgydXd3d7d7T/u7RScQEROgd4Vj+fZ0vT8d9+tJOxcL2XRlEBQJ8RmeLyL+lej1QH0GhiKh3pdINkFq8TVYhdE9SfRFhiKjo8hBZC8x3L3NVmKwEVmLrCT6a5HVu/SW/6m7kOj08HgSMX9jJnreUfaDoMjwaa3BaH64vzOA536YiwQMGlZQOCB2AAAAkAQAnQEqFAAdAD7hXqhNqKUkIjAMARAcCWcAyRAh38GcZ+21v4Acks4pZkLAAP7x3CqxPcxM0nzSzbDi+9u3/eurzpcdg+3G3x39raNKQj6BcrwtQlgscgs8HlSHJjC9sNM2drG54voR68p2oaU2QZmxU7gAAA==",
+  "color": "#d8d8d8",
+  "alt": {
+   "en": "HUFFS 500 ml jar",
+   "ar": "عبوة HUFFS ٥٠٠ مل"
+  },
+  "post": null,
+  "group": "product"
+ },
+ "huffs-logo": {
+  "width": 695,
+  "height": 732,
+  "widths": [
+   480,
+   695
+  ],
+  "alpha": true,
+  "blur": "data:image/webp;base64,UklGRjYCAABXRUJQVlA4WAoAAAAQAAAAEwAAFAAAQUxQSDsBAAABkKVtk2k7f1Uf27Zt+5zYtm3btu/sZAQZgq9zZ8/ASa+uCvbKGCJiAgCA0Xj5+dfPz04VwSAw8WFPRVX08zJwAMIF9axTddbpehgABpPUigZ0+q0BDAIeqKe+Vm/AgFH6S8XP6Zt4kMEoFfUXdYVggzH/pSpFYEalVfETfZ8AIpin6vys3gMDBvPUSiAR2/UPCLfVek7EWU/3ggEQIfyqiqiK2l1gIgLCgxgj73/67n24145QQxyMpuW93Do/J3lczrgF3VOnbV+4cmL8sOHTz26fGzO3JXX9gfKGPYcvnl5VN//g6nGDm4cfb16xPHr4kiXR5XNyN02qnBS6ZOSZEXOnhOfPnxyRWjOlsq/MLGpvrh2+YFE+UuYWwQzrBQhxqUBEIVEwg4IAgBnB5bUtWdndLWWtrc2lYAYAVlA4INQAAABQBQCdASoUABUAPu1srFCppaQiqAqpMB2JZgCdMwzycngAOmLaJspI0fa/0eSzekQ05qAA/ugzHBSv6aHnlZFXCQ1zDFVncSfTaCNovubq3mXFGh0KG09labHBD+NRnf12FSO3f/oRbyV8uP7Fa2DoKRTEdrkWSeWbB3LAYQxTkVVX4pnSE3hX/0ngtJi4Hq2YGR+F/8nYP3Mo10hBxwtcMLdMobDiQu9cZNTKu8zB49eKS1znJKjHHQ40pvW2370q11/j/8Byo0LL2wKWtA0/EBOAAA==",
+  "color": "#080808",
+  "alt": {
+   "en": "HUFFS Hair Treatment logo",
+   "ar": "شعار HUFFS لعلاج الشعر"
+  },
+  "post": null,
+  "group": "product"
+ },
+ "ba-1-before": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoUABsAPu1qr1CppaQiqAqpMB2JYwCdMt8BtFdgaWh9/U8jz83WhJ9kl5bcVLoAAP7V62BHXEJSWVwJZjQxEviyPU+ay6nh7iTqW6ce5T8RJukoUtTjpcQXsCKe1DsJAhgODEr4BuQl1jXVmH0k0kiaZKAmTPekKJhFDc8gEWCiKPqzo9h68Du+/tpxnzCIjBHB50dbr7XVjrP4h90YK3HxVp9RB+jzAAA=",
+  "color": "#584838",
+  "alt": {
+   "en": "Client 1 before the HUFFS treatment: frizzy, tangled hair at the crown, a gloved hand lifting a section",
+   "ar": "العميلة 1 قبل علاج HUFFS: شعر مجعد ومتشابك عند أعلى الرأس، ويد بقفاز ترفع خصلة منه"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-1-after": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASoUABsAPu1kqE2ppaOiMAgBMB2JZgCsM1XDTFT12f7aXayAaLuEKZtjrS0PeAD+4Zr8onBo3IBEdwCm+7+6lSPN63Z55yL0r6cDR3p5N7SEemu5uDHeDzP7JaAz3czY0DwCalvBHca7RAZGZ678hWmaPwlQkFwh3QuQIB2GvL3pzjYt1IJmJTQvivTmf3zZlpmI8Z4yo4jhZ+xNfsigo+5VlsfA77MAAAA=",
+  "color": "#483828",
+  "alt": {
+   "en": "Client 1 after the HUFFS treatment: smooth, glossy hair lying flat from the parting",
+   "ar": "العميلة 1 بعد علاج HUFFS: شعر ناعم ولامع ينسدل مستويًا من الفرق"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-2-before": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBQCdASoUABsAPu1qq08ppiOiMBgIATAdiWIAnRH/4B8m6lP1r4KrRGjQwJOZoHcrrIqY0APYAP6W/YpiiAgT7WoCjSlxsk3OQxMqyylQDBZvKAz8GGBVceKE1rfDwrIFqwcE7O0sg8Pw/PJUJqpzHw8hJ+gAgPGktfo7BRk6vO79E7s6DZwjsWdElrBwus16OyyaRp0GCHepI4zQAAAA",
+  "color": "#787878",
+  "alt": {
+   "en": "Client 2 before the HUFFS treatment: shoulder-length, tightly curled, frizzy hair with caramel ends, seen from behind",
+   "ar": "العميلة 2 قبل علاج HUFFS: شعر مجعد كثيف بطول الكتفين وأطرافه بلون الكراميل، من الخلف"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-2-after": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoUABsAPuVgpU2pJaOiMAwBIByJZgCo9Bw7AB14XhVsZIEomxP1y4+zYAD96acsMfVra0EUOAzhCd2O9S10n2BM+wzcz4h/j3Qc5Cuw6CLEJDRBU8QEFFAwHibS+umXOZW4kKqz0Rdk91mihmUxkJWpcrhpRJM+DL+pcLVB2gv+VUITDQiav6Qe0fw4AA==",
+  "color": "#282828",
+  "alt": {
+   "en": "Client 2 after the HUFFS treatment: straight, smooth hair with caramel ends falling past the shoulders, seen from behind",
+   "ar": "العميلة 2 بعد علاج HUFFS: شعر ناعم مفرود بأطراف بلون الكراميل ينسدل تحت الكتفين، من الخلف"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-3-before": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBQCdASoUABsAPu1wr1IppiQiqAgBMB2JYwC7AAvgcWZ24wcLP0vzVLYaSbr0r3KiESgAAP3qVQgv1cmggdC4sMfAoMMGkZ3ELmNxZMUq0OVthsKFMYY7IbbPqmqQdRisILRfv+PLC4FfHHOHEBRUc6kRGH4oCYa0UW7oa0EUAA==",
+  "color": "#584848",
+  "alt": {
+   "en": "Client 3 before the HUFFS treatment: long, frizzy, wavy dark hair, seen from behind",
+   "ar": "العميلة 3 قبل علاج HUFFS: شعر داكن طويل مموج ومجعد، من الخلف"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-3-after": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBQCdASoUABsAPu1wsFIppiSiqAgBMB2JQBUegW4/t8MavFHhWCJypKOzxMbhY+AAAP5nGeoztwnHN93YhkRz5GseAUMFabEVq8ibH2oYZRl5HFwk7FsUtUT5hUx4ydPx7ZVyxbjTRAqp115KkWl9nvRVM6yIielg8mMLAJxVzGN9z8RxvLNrkgpsSimdjxnp+EdzABCQAA==",
+  "color": "#382818",
+  "alt": {
+   "en": "Client 3 after the HUFFS treatment: long, straight, glossy brown hair, seen from behind",
+   "ar": "العميلة 3 بعد علاج HUFFS: شعر بني طويل ناعم ولامع، من الخلف"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-4-before": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBQCdASoUABsAPu1mrE+ppSQiMBgIATAdiUAWHYHd52fZi0WsI51mP5JtLTytRHQqVxVgAPzPbHPE0/rMccmue7QJZZ+Z1xg706fT5muBm5HdknJ/ilqYHAQxR2ArtujAmF/W9xp2pItspncdafQouW8uGuJy7cROzi7CZqfs2ybBuvjHnLPey6X7yykyWxX2IWPSjeBuDGu+Y1oq0gwmV5N5108g3E8XAAAA",
+  "color": "#c8c8b8",
+  "alt": {
+   "en": "Client 4 before the HUFFS treatment: frizzy, curly brown hair with highlights, seen from behind",
+   "ar": "العميلة 4 قبل علاج HUFFS: شعر بني مجعد بخصلات فاتحة، من الخلف"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ba-4-after": {
+  "width": 960,
+  "height": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABwBQCdASoUABsAPu1qrlCppaQiqAqpMB2JQBUeggl1lOiDekxjXAMPcPIRP9ivzK0SpsAAAOJOY5R0LqUYwYBpfZvaRbHQmk0cAUKD+WqZ0/kod1His0Py+kBlO+CCpN2MBsB9KKJASIL3FeSSYeDvdvh+eWx+AICaqa/OSpxef+mivvwnvK6Ea0GS8L2UnzCFd91sDDces+MLZwiDP+GDAq00VT/7Nuesk8KVHl8p/RQfuPK2REvJZLAJXQb8cAkSYqVLyfcXWIAA",
+  "color": "#c8b8a8",
+  "alt": {
+   "en": "Client 4 after the HUFFS treatment: straight, shiny brown hair with highlights, seen from behind",
+   "ar": "العميلة 4 بعد علاج HUFFS: شعر بني ناعم ولامع بخصلات فاتحة، من الخلف"
+  },
+  "post": null,
+  "group": "gallery"
+ },
+ "ig-01": {
+  "width": 361,
+  "height": 640,
+  "widths": [
+   361
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAwBgCdASoUACQAPu1qrlCppaQipWzJMB2JYwC7ADnf1265KzUU+2VZLemGIK/+J/eGo+2uvS6p2Mu0AP7vwHk9K2NXC353LVOWgs4m0UuXJ0vHOANOHui99kI9iBUEjqR0+H/pJGKIACTVjpcO3A2lkok3HE+tgxShgg26MkbLR2bHTbZmf6HQaCJWKIdVgugAsrugLFj8x4C9n+3o+mQe8ADKd6hFVwwCecDomYDDcYyCvSyjtWKE/vW1NEZAP7G+pTilGe8FAAAA",
+  "color": "#e8d8c8",
+  "alt": {
+   "en": "A stylist blow-drying a client's freshly washed hair",
+   "ar": "مصففة تجفف شعر عميلة بعد غسله"
+  },
+  "post": "https://www.instagram.com/moscowcolors/reel/Df-W3ngBZ00/",
+  "group": "gallery"
+ },
+ "ig-04": {
+  "width": 360,
+  "height": 640,
+  "widths": [
+   360
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAABwBwCdASoUACQAPu1qq1CppaOiqqgBMB2JYwDFC5NESELylbYClaReEDijFHT+as8JMlFblQMO4ZvJIooiuKMUNN0WAADLCVEp01hwlChW16UjUZjspa4V109b4zA59HD3JBx4E7SAaYzMqdzd/gVo2pQWCnzeQ2X0we3jlsSioa+puZwQCMNLZhYinwy238RkuKvnTZ7oV9m1JVTmOlHnPlwYui8n2sTY9mXBGyYPdjtUJeiQXHl8vT730fXWM6tpKHYBRslXXFM4Z2hskSpyl5I1TxsfSuuiAvWpaRQL8iA5oyROIUgP3tGQQo3iEpEUwN7U7XwAAA==",
+  "color": "#c89888",
+  "alt": {
+   "en": "Brow tattoo removal results after the first and second sessions",
+   "ar": "نتائج إزالة تاتو الحواجب بعد الجلسة الأولى والثانية"
+  },
+  "post": "https://www.instagram.com/moscowcolors/reel/Dgj_tFdMb-p/",
+  "group": "gallery"
+ },
+ "ig-08": {
+  "width": 360,
+  "height": 640,
+  "widths": [
+   360
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAACwBgCdASoUACQAPu1qqlAppiOiqqoBMB2JQBdmcwEWH3gzlpdDwDULf5itzCsTQDR44nhyfISzks+Llr+LwAD9yiR4lUqRPd2ixsJ/tfpZU7dCPgPdY/G+KS1/66MkKxntavyOyKcBbfNyF3VzXNISZTAZS5TSiXjUIyQSgTAeKBVmJEPuqDIHZyWkGH92F0HrsWkJ39ITwMra7MHPl8kzIF9qe4/ElHtBRbcKz3GfI+3KcDUADtYfgc067WDRs7cHAK2xUMLd9YCjYsQZrJy80r9GwY3n94S0s47yyvPKhPrUDTGS73SzDgZ+wR5uDNkx5SKem0Jb9cQleAA=",
+  "color": "#585858",
+  "alt": {
+   "en": "A team member holding a lip brush, explaining lip colour",
+   "ar": "عضوة من الفريق تمسك فرشاة شفاه وتشرح لون الشفاه"
+  },
+  "post": "https://www.instagram.com/moscowcolors/reel/DgaHzeYI0q7/",
+  "group": "gallery"
+ },
+ "ig-09": {
+  "width": 480,
+  "height": 640,
+  "widths": [
+   480
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoUABsAPu1qrVCppaQiqAqpMB2JaACdMt8BSS6JzkqjuttEb77Tx6ZnDkhwAP6PGMhREu+lImsiDNZcg/4LtoNPSWt9RmGxtYeivOO9aUoxe5J5/DflsyrqaqySzSAUf95+qU+hV1DbvhVHkUQkYLxOGV41G8qXAAwoxbT5394bICflZXC4vQoqYwRke/aOUx3WxRIMVcwpFstaC0X22nF+QYvlEb7Oahxz8eJBQAA=",
+  "color": "#d89878",
+  "alt": {
+   "en": "Close-up of soft pink lip colour work",
+   "ar": "لقطة قريبة للون شفاه وردي ناعم"
+  },
+  "post": "https://www.instagram.com/lipcolorbyraniarefaatt/p/DgYUE5OkSJw/",
+  "group": "gallery"
+ },
+ "ig-10": {
+  "width": 640,
+  "height": 485,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JaACdMoRwABorsQhybCR4APfaXO9SkzdYfLGn2x5bBgBqUS5R9TNVLMgUiFcoQ2r/LrEVmkZaG2UseyYJklFYaYXeBSth8uIb/WyU1yjPmrxzlIEFB40DXkZhpmj7TNmqrFiUincDdG74yEKSSiJkDkkvioWZ1AAAAA==",
+  "color": "#b89868",
+  "alt": {
+   "en": "A jar of clove and rose-petal body scrub",
+   "ar": "برطمان مقشر الجسم بالقرنفل وبتلات الورد"
+  },
+  "post": "https://www.instagram.com/moscowcolors/p/DgYGMdrovij/",
+  "group": "services"
+ },
+ "ig-11": {
+  "width": 640,
+  "height": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBQCdASoUABQAPu1ur1KppiQiqAgBMB2JZACw7YwIaPEtJTu+HZqZl3XOFDgJyeEYYpAAAP6+g393Qrt1qSMd8D8B33f9N44UPwpR6QYA/5/2cKgIvchFLiQ/VyIHBrKVWHhuCjzM04SOaRmKSk5sLP3+oIWpvgp8VSnKBqC3hUr55l+VnTW0M36SNGG0bq4+VkUt3o/VC7JwtLZECPMR9IAAAA==",
+  "color": "#181818",
+  "alt": {
+   "en": "A smiling client showing her healed lip colour",
+   "ar": "عميلة مبتسمة تظهر لون شفاهها بعد التعافي"
+  },
+  "post": "https://www.instagram.com/lipcolorbyraniarefaatt/p/DgX0a9rxgjq/",
+  "group": "gallery"
+ },
+ "ig-12": {
+  "width": 360,
+  "height": 640,
+  "widths": [
+   360
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAADQBgCdASoUACQAPu1qq1CppaOiqqgBMB2JQBOmUJElApdJqCx8qZwJ6LPuI4GnYc/SyMUk51P+UQBaeUYRdAAA3mZGspTug0rMgLLySdgaXmJqDBvMkjw+J3V9S8W1k1SAsrx4TDP8qsybnC7a4CzZmgLv182Af4MDZPqevex4Ti/8WIO0nwpt8hT1O3uh8XFGkHH+uY1gUARBbxFJNUl+Jkc8MjQEPHq2NIXYVdVtrtAULpBXhe8HTVqNjOa2hOsOW99uBdA3SPLu9FH3kRPAjIunS9Q8zYak2x+rOw4hOiMb1cAnyzRtukdG/PUESpjk5rztZSa0xFBtCrYrIyJdVUe41OK5gYIRSYAX+mI6wEZFWLxqxhQqLcUDxOPx6Px4AAAA",
+  "color": "#f8f8f8",
+  "alt": {
+   "en": "Old blue-toned brow tattoo before and after removal sessions",
+   "ar": "تاتو حواجب قديم بلون أزرق قبل وبعد جلسات الإزالة"
+  },
+  "post": "https://www.instagram.com/moscowcolors/reel/DgSQU9DoCRc/",
+  "group": "gallery"
+ },
+ "svc-moroccan-bath": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADQBACdASoUABQAPu1urlIppiQiqAgBMB2JQBfpP/xbNAgkIZEex8u70O1/VwXTgAD92U6OxYmRHfXFtZcj4MgJA9ZOopc+nvmDjYMa5rj103feTpc1cJUujrR3EK6E6W0bj4EYNaXYYTATDBltqytxRMyRF/SYIWuM9XOupGTsRqF3zCF8P4tfxvzleKm7C4um2H2V29zo8KdMzBhBCHpFRszt0TCVQOL9fwydLD5jFeKzWR2+jAIBAAA=",
+  "color": "#b89878",
+  "alt": {
+   "en": "A brass bowl of sugar scrub with rose petals and cloves on hammam marble, beside a black kessa glove and a copper bowl",
+   "ar": "وعاء نحاسي فيه مقشر سكر ببتلات الورد والقرنفل على رخام الحمّام، بجانبه ليفة كيس سوداء ووعاء من النحاس"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-divine-aqua-therapy": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoUABQAPu1ur1IppiQiqAgBMB2JYwDA3Yx2VfaFkD0u+2SZWCIrWbugWNIAAP6zpRiuWqEd9OwlhzWeI6TiDtC5WM4VzaNejrYTYPfJse1q7nyk4+BFYs0jjK26+s1cJYSkOBKgwcEMw0WI8CKW2c2ybDyR2PgLJr9OhwVjxbjpez+ZTNPKJpKyT86yo2FtBgPBFcQAFQL6vj7nmZnbDAvIAAA=",
+  "color": "#b8a898",
+  "alt": {
+   "en": "A relaxed woman with her eyes closed, a cream mask on her face and her hair wrapped in a towel, as steam drifts over her",
+   "ar": "امرأة مسترخية مغمضة العينين، على وجهها قناع كريمي وشعرها ملفوف بمنشفة، والبخار يتصاعد حولها"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-diamond-asmr": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBQCdASoUABQAPu1urlIppiQiqAgBMB2JQBUkeBKxeN536SmnDLyJmBkwoWlF1+TArsQwAP7L9a80RPvWY17j0nBuI8GbKqULzqsOJbHctOKNTqt7Lj6Q00DsSS7NDNc6ss8jbbUTm3Gw16g127SpvYQXYIAQjLR2QH5VnMiwiKFZr6Bz4H4Df4tWyGjHVhbQHBSKMtvt6dIyPCXO/MDeWEpaQlsxGAsO5YSbZ3zjMsRSHAAAAA==",
+  "color": "#d8c8b8",
+  "alt": {
+   "en": "A soft brush swept slowly across the cheek of a relaxed woman with her eyes closed",
+   "ar": "فرشاة ناعمة تمرّ ببطء على خد امرأة مسترخية مغمضة العينين"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-massage": {
+  "width": 2048,
+  "height": 1640,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoUABAAPu1iqU2ppaOiMAgBMB2JYgCdMoADQvxZ/K7QROOfzAAA/F9u9S5ZYgyOeNqUBY4OfDk0gDmcmPtwADUI2HhhtsUv+CX1F1wEraF1xj7PJy/CXk+RvK57FRXaBgZF+L0cnx2+qQr+byTN2uAExwQ6E4f7/T6WEg4Ed+AAAA==",
+  "color": "#f8f8f8",
+  "alt": {
+   "en": "A therapist's hands massaging oil into the shoulders of a woman lying face down on a massage table",
+   "ar": "يدا المعالِجة تدلّكان كتفي امرأة بالزيت وهي مستلقية على بطنها فوق سرير التدليك"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-aqua-hair-spa": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABQBQCdASoUABQAPu1ur1IppiQiqAgBMB2JQBdgMZPKMJwnl41o12+1kPPKiOHfPPWT2tAA/mR4RzY6ggYUeDdn4E5uhldzsr++cfyTurMe6zHqZqnk1GVK6U/8OMUU/ekp09QmHkWMbAxb05yV096x5b2DpUPLmqXisLW/k9B6pb1wrBr1aKeTNkbwb+22EaFPNrTbx48xChMpt6y44B3/6vsvyoGt/KtzJ0gh2R0aWUuqzJyXjPdp8S+KempONyiJae+Ljut5+84AAAA=",
+  "color": "#e8e8e8",
+  "alt": {
+   "en": "Warm water running through long dark hair in a salon basin while a therapist massages the scalp",
+   "ar": "ماء دافئ ينساب على شعر طويل داكن في حوض الصالون بينما تدلّك المعالِجة فروة الرأس"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-waxing": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBACdASoUABQAPu1urlIppiQiqAgBMB2JQBadAcrHLadLbaT04OEyFEYfUsLz1AAA/vBnfcBsJ3nuH7CttPkkpNaV6PDASzRmisu9IHg3LHJ99sRetBw8fghCKC5ZyETgtTMzi8hkOu/DJvHanfdARCzidjnAp5mBD2ZMiMyk4qj7R80rIgK98waWfT7Xq8B3PQ9s5PylkCLzMpG96dO3dNQ3mzuivZP67sOVUA6p55vBjxBqgnEAAAA=",
+  "color": "#f8f8f8",
+  "alt": {
+   "en": "A wooden spatula lifting warm honey-coloured wax from a wax warmer, with waxing strips and cotton pads on a marble tray",
+   "ar": "عصا خشبية ترفع شمعًا دافئًا بلون العسل من جهاز تسخين الشمع، مع شرائط الواكس وأقراص القطن على صينية رخامية"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-haircut": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBQCdASoUABQAPu1ur1IppiQiqAgBMB2JQBadZYJz4KpH5ShALXUzy77PmytFskMuYAD+61q/ytkFWio094IDTraMjZvWXsq16itfhFa++920OD4WHZi7VNgFFlUeFrVaI11BuyUZ5leX18nip3HY9igxl1MahMqpb0D6iiwPO9AwC2K3mQ5jHaoXn2KJnhibqaxAbGe579+3CQJmhlPoPi7yjcbBURcJ3D3ZDBlCsFxSCqchQ5E442PHjKhg70zNVad6NCFVygBcrKQAAA==",
+  "color": "#e8d8c8",
+  "alt": {
+   "en": "A stylist combing and trimming a client's long dark hair, seen from behind",
+   "ar": "مصففة تمشّط شعر عميلة طويلًا داكنًا وتقصّ أطرافه، من الخلف"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-hair-extensions": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBQCdASoUABQAPu1urlIppiQiqAgBMB2JZQCsAdwLgiNc+TEieA6jzPSKSmq1v73GZlyQAP7rLj+A6iGXWb/O9IAUpWQ4vb5D0X5Jwhu7LzpHG6wovQIsnL+e4aYMXAAlNEkMba71GpvJJYIAM9p91Lp/dsw/ZGnE4kFIymczc1sR5CzQdcDDXKFQBJJnq0iMxafUNLty8uIHaWIcbk5jPf2LqN3zSFLmqUyc4lNdeHE8AAA=",
+  "color": "#d8c8b8",
+  "alt": {
+   "en": "A stylist clipping a weft of hair extensions into a client's long dark hair, seen from behind",
+   "ar": "مصففة تثبّت خصلة من وصلات الشعر في شعر عميلة طويل داكن، من الخلف"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-deep-facial": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBQCdASoUABQAPu1wsFIppiSiqAgBMB2JQBbZMZPMtp3XuyQrNblX7dFQItYeZ4dwAAD+6FT/patGuqQHsapWovoYCqoUtrZQC52HAvscWZKpYQtMkMB5Ffo5Rewznjfn5NWOGYQWPrV7+2Y6K/nAfYqWRI9OJqJf2StQGfpnei5v5PzWyyRmMSGm5IxAMQNZMOZdsVeCYcnPZ5d33iFqqOMtfzay+xXHzHp0JoZp2LYDOKagqwX4E2oQmxG9+KsjgSgAAAA=",
+  "color": "#d8d8d8",
+  "alt": {
+   "en": "A facialist brushing a clay mask onto the cheek of a relaxed client whose hair is wrapped in a towel",
+   "ar": "أخصائية بشرة تضع قناع طين بالفرشاة على خد عميلة مسترخية شعرها ملفوف بمنشفة"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-hydrafacial": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBQCdASoUABQAPu1urlKppiQiqAgBMB2JYgCdMoBOAA/idRux+R2o2nPH3+It+xjhXC4AAP6vmZlOTQa6CIjmZ8dEnnRvbGOJxAcCM69CX4Lq065VMaJvVLIMGYGQ2BhsGSguWOeQzTJquDlEOrG0gfPrRA3aIGCapP1MQFo9MOrKXbiUgkimkdrdqs0IFh1veijSESnAHuqK4sYqktWAoZEORgU9t0vQ8uihHyObh3lXUAA=",
+  "color": "#d8c8b8",
+  "alt": {
+   "en": "A gloved hand gliding a hydrodermabrasion wand across the cheek of a relaxed client with her eyes closed",
+   "ar": "يد بقفاز تمرّر جهاز تنظيف البشرة المائي على خد عميلة مسترخية مغمضة العينين"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-back-cleansing": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADQBACdASoUABQAPu1ur1KppiQiqAgBMB2JYwC06AqD8sFX55DLEEWMMsE69W4TWAD+jvx0btZO0tuZDuyekp4BYmcMHmzv/MDzoVHkqf3/JdRMUtypYklvzDu1/w9j3fIKxHz85UtIfXMDtZGSkHt2xkXxOZhYieeqP1gi+eb0faCWT5ucFvsBGsgYaoVhS80F/gc6XrAYWzchnhwwyFS6eqvCgyg2EPTVAAAA",
+  "color": "#e8e8e8",
+  "alt": {
+   "en": "A facialist in gloves brushing a cream mask across a client's upper back as she lies face down",
+   "ar": "أخصائية بقفازات تضع قناعًا كريميًا بالفرشاة على أعلى ظهر عميلة مستلقية على بطنها"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-permanent-makeup": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBQCdASoUABQAPu1wsFIppiSiqAgBMB2JYwC/Oy6oypJfMYXjb6RktViE3U41Wb+IiwAA/slDpTPXw1+fitwQiLE7T8ockkvqrv2ddlzG5QHJxKHyQNWrhpR+qD/ny0NpcrJw2VZiZTkqyr3mpE9gxSIuhWSDZSZHl6/NFcGxy1uJsdE7SVUPBL5P2LbVRSsIlgI6SBdF6RWQT6LnpIRMkdLddKP0522GeC1fZoJewGNeAwgEAA==",
+  "color": "#e8d8d8",
+  "alt": {
+   "en": "A gloved hand holding a permanent-makeup pen above a tray of nude, rose and berry pigments",
+   "ar": "يد بقفاز تمسك قلم المكياج الدائم فوق صينية فيها أصباغ بدرجات النيود والوردي والتوتي"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-lash-extensions": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoUABQAPu1ur1IppiQiqAgBMB2JQBWF7rAe/mDf+2y26OxKX3ol8bDoT/rAAP7JDaRFU9FliXCv7uXQaDLFRo/2qDAHkKM57r9pz4mLUAyMg4kycM5wjuIm4Uuyl7ELq0h1vw1A/Jm3FUm6YEw2xt5DiOO11WhdCDk4zRSUUNhp13X66rCZvxTzfdrDmeTKLyvBJ36FM1Zyxzb9ngxsFrPEhqYAAA==",
+  "color": "#a86848",
+  "alt": {
+   "en": "Tweezers placing a single lash extension on a closed eye, with a gel pad under the lashes",
+   "ar": "ملقط يضع رمشًا واحدًا من وصلات الرموش على عين مغمضة، مع لاصقة جل تحت الرموش"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-lash-brow-lift": {
+  "width": 1580,
+  "height": 1580,
+  "widths": [
+   480,
+   768,
+   1080,
+   1580
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwBACdASoUABQAPu1qrFEppaQiqAqpMB2JYwC06A3hWDZw0GDvvwb+5lhm2EEuWgAA/q+c8oZmXnHpCYB6avSuT/BSJFUvdx6urBYkva8xPQ3U/IEVq9netMaawZbnZ9+37G1wUpjoyRaPqFm3ci56ULZugF3rovBiQKAnx7X0AwYmAAA=",
+  "color": "#e8b898",
+  "alt": {
+   "en": "A spoolie brushing full, lifted brow hairs upward above a closed eye",
+   "ar": "فرشاة حواجب تمشّط شعر الحاجب الكثيف إلى الأعلى فوق عين مغمضة"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-pmu-removal": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBQCdASoUABQAPu1ur1IppiQiqAgBMB2JQBOmcdgsWT2TeqKGbte4KI2xSTouZycAAPzz/nXtR2wvN+xF2I3sACe/uJPjbahxu78Pyi4aiJSDuKGD0TaKSt7tNjzREs/nER5ex0b/Uru72ZOJcKWPwFcy13WdwIkudo1NhxwY4Cb4wUddrh5rzMcqFtEy0EaV0uPi+m41C0GL9Dr+NBT35ZYIcPeTSyx8T4jA9AOiAIcJzhdvWJfAAAA=",
+  "color": "#a8a898",
+  "alt": {
+   "en": "A gloved hand pressing a cotton swab along the brow of a relaxed client, with a small dropper bottle on a tray behind",
+   "ar": "يد بقفاز تمرّر عود قطن على حاجب عميلة مسترخية، وخلفها زجاجة صغيرة بقطّارة على صينية"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ },
+ "svc-manicure-pedicure": {
+  "width": 2048,
+  "height": 2048,
+  "widths": [
+   480,
+   768,
+   1080,
+   1600,
+   2048
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABwBQCdASoUABQAPu1ur1IppiQiqAgBMB2JYwCsIO6gtwy4DQsLVViZpvfyfbWQVsUPrwPAAP7gzqJzu0LT7SRZ0S/7c3zxX+jyR1H7JETrYBjT1Mm+ZF1D+ng1yfpjp/oKpMx3lL7MldwjZ9ItWHQ1idntdQZsqWcI8rDy5XFCk56jRpDV/revlVXaGJjDwKzOTufyrfCLyxMnl9HfWvjZr6cHj4d8BrQFmN8ISz09EsC32Pgt+iHvypxl7fu/qM04DC82Al+gAA==",
+  "color": "#e8d8c8",
+  "alt": {
+   "en": "A manicurist shaping a client's natural oval nails with a file over a folded linen towel",
+   "ar": "أخصائية أظافر تبرد أظافر عميلة الطبيعية بشكل بيضاوي فوق منشفة كتان مطوية"
+  },
+  "post": null,
+  "group": "services",
+  "generated": true
+ }
+}

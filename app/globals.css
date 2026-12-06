@@ -1,0 +1,521 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+/* ------------------------------------------------------------------
+   Moscow Colors design system
+   Tokens → app/tokens.css (generated, OKLCH, WCAG-checked)
+   Glass → iOS 27 Liquid Glass refinements, driven by --glass-tint (0–1)
+   ------------------------------------------------------------------ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-metal: var(--metal);
+  --color-metal-ink: var(--metal-ink);
+  --color-jade: var(--jade);
+  --color-jade-ink: var(--jade-ink);
+  --color-tint: var(--tint);
+  --font-display: var(--ff-display);
+  --font-sans: var(--ff-sans);
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 36px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-ios: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+:root {
+  --ff-display: var(--font-fraunces), "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --ff-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI Variable", system-ui, var(--font-geist), sans-serif;
+  /* One variable Arabic family (2 files) for body and display: each extra webfont file re-shapes the whole Arabic page when it lands. */
+  --ff-ar-display: var(--font-alexandria), "Segoe UI", Tahoma, sans-serif;
+  --ff-ar-body: var(--font-alexandria), "Segoe UI", Tahoma, sans-serif;
+
+  /* 4-pt spacing */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-10: 40px;
+  --s-12: 48px; --s-16: 64px; --s-20: 80px; --s-24: 96px; --s-32: 128px;
+
+  /* fluid type (min @ 360px → max @ 1440px) */
+  --t-xs: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+  --t-sm: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+  --t-base: clamp(1rem, 0.97rem + 0.14vw, 1.0625rem);
+  --t-lg: clamp(1.125rem, 1.06rem + 0.3vw, 1.3125rem);
+  --t-xl: clamp(1.375rem, 1.22rem + 0.66vw, 1.875rem);
+  --t-2xl: clamp(1.75rem, 1.45rem + 1.35vw, 2.75rem);
+  --t-3xl: clamp(2.25rem, 1.7rem + 2.45vw, 4rem);
+  --t-display: clamp(2.75rem, 1.7rem + 4.7vw, 6.25rem);
+
+  --wrap: 1320px;
+  --gutter: clamp(20px, 4.4vw, 64px);
+  --section-y: clamp(80px, 11vw, 160px);
+  --nav-h: 64px;
+
+  /* Glass */
+  --glass-tint: 0.55;
+  --glass-blur: 22px;
+  --glass-sat: 180%;
+  --glass-rim: oklch(100% 0 0 / 0.62);
+  --glass-edge: oklch(0% 0 0 / 0.1);
+  --glass-border: oklch(100% 0 0 / 0.34);
+  --glass-shadow: 0 10px 30px -10px oklch(20% 0.02 20 / 0.2), 0 2px 6px -2px oklch(20% 0.02 20 / 0.08);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --glass-rim: oklch(100% 0 0 / 0.16);
+    --glass-edge: oklch(0% 0 0 / 0.4);
+    --glass-border: oklch(100% 0 0 / 0.1);
+    --glass-shadow: 0 12px 34px -12px oklch(0% 0 0 / 0.6), 0 2px 6px -2px oklch(0% 0 0 / 0.4);
+  }
+}
+[data-theme="dark"] {
+  --glass-rim: oklch(100% 0 0 / 0.16);
+  --glass-edge: oklch(0% 0 0 / 0.4);
+  --glass-border: oklch(100% 0 0 / 0.1);
+  --glass-shadow: 0 12px 34px -12px oklch(0% 0 0 / 0.6), 0 2px 6px -2px oklch(0% 0 0 / 0.4);
+}
+
+/* ---------------- base ---------------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--nav-h) + 24px);
+    background: var(--bg);
+  }
+  body {
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--ff-sans);
+    font-size: var(--t-base);
+    line-height: 1.55;
+    font-feature-settings: "kern", "liga", "calt";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  :lang(ar) body, body:lang(ar) {
+    font-family: var(--ff-ar-body);
+    line-height: 1.75;
+  }
+  /* English inside Arabic pages (verbatim reviews, the language switch) uses the Latin text face.
+     Zero specificity, so any component that sets its own font (the serif review quotes) still wins. */
+  :where(:lang(ar)) :where([lang="en"]) { font-family: var(--ff-sans); }
+  ::selection { background: var(--tint); color: var(--ink); }
+  img, svg, video, canvas { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .glass :focus-visible, .glass:focus-visible { outline-offset: 2px; box-shadow: 0 0 0 5px color-mix(in oklch, var(--focus) 22%, transparent); }
+  [hidden] { display: none !important; }
+}
+
+/* film grain over everything, very quiet */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  background-image: var(--grain);
+  opacity: 0.045;
+  mix-blend-mode: multiply;
+}
+[data-theme="dark"] body::after { mix-blend-mode: screen; opacity: 0.035; }
+
+/* ---------------- typography ---------------- */
+.display, .h1, .h2, .h3 {
+  font-family: var(--ff-display);
+  font-weight: 340;
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 50;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.display { font-size: var(--t-display); line-height: 0.98; letter-spacing: -0.035em; }
+.h1 { font-size: var(--t-3xl); line-height: 1.02; letter-spacing: -0.03em; }
+.h2 { font-size: var(--t-2xl); line-height: 1.08; letter-spacing: -0.022em; }
+.h3 { font-size: var(--t-xl); line-height: 1.18; letter-spacing: -0.012em; font-weight: 380; }
+.display em, .h1 em, .h2 em {
+  font-style: italic;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  color: var(--metal-ink);
+}
+:lang(ar) .display, :lang(ar) .h1, :lang(ar) .h2, :lang(ar) .h3 {
+  font-family: var(--ff-ar-display);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+:lang(ar) .display em, :lang(ar) .h1 em, :lang(ar) .h2 em { font-style: normal; }
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--metal-ink);
+}
+.eyebrow::before { content: ""; width: 22px; height: 1px; background: currentColor; opacity: 0.7; }
+:lang(ar) .eyebrow { letter-spacing: 0; font-size: var(--t-sm); }
+.lead { font-size: var(--t-lg); line-height: 1.55; color: var(--ink-2); max-width: 58ch; text-wrap: pretty; }
+.body { color: var(--ink-2); max-width: 65ch; text-wrap: pretty; }
+.meta { font-size: var(--t-sm); color: var(--ink-2); }
+.tnum { font-variant-numeric: tabular-nums; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+
+.link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in oklch, var(--accent) 40%, transparent);
+  transition: text-decoration-color 200ms ease;
+}
+@media (hover: hover) and (pointer: fine) { .link:hover { text-decoration-color: var(--accent); } }
+
+/* ---------------- layout ---------------- */
+.wrap { width: 100%; max-width: calc(var(--wrap) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section-y); position: relative; }.section-head { display: grid; gap: var(--s-4); margin-bottom: clamp(40px, 5vw, 72px); max-width: 760px; }
+.grid-12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 28px); }
+.hairline { height: 1px; background: var(--line); border: 0; }
+
+/* ---------------- Liquid Glass (iOS 27 refinements) ---------------- */
+.glass {
+  /* --glass-surface is an optional override; by default glass takes the surface colour of its own theme scope */
+  --_tint: color-mix(in oklch, var(--glass-surface, var(--surface)) calc(var(--glass-tint) * 100%), transparent);
+  position: relative;
+  isolation: isolate;
+  background:
+    linear-gradient(180deg, oklch(100% 0 0 / 0.12), transparent 40%),
+    var(--_tint);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-rim),          /* brighter specular rim */
+    inset 0 -1px 1px var(--glass-edge),       /* darkened edge */
+    inset 0 0 0 0.5px oklch(100% 0 0 / 0.06),
+    var(--glass-shadow);
+}
+/* stronger diffusion: a soft tint layer that tames busy content behind */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: color-mix(in oklch, var(--bg) calc(var(--glass-tint) * 28%), transparent);
+  pointer-events: none;
+}
+/* pointer-tracked specular highlight (desktop; set --mx/--my via useSpecular) */
+.glass[data-specular]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, -40%), oklch(100% 0 0 / 0.32), transparent 60%);
+  opacity: var(--spec, 0);
+  transition: opacity 300ms ease;
+  mix-blend-mode: soft-light;
+}
+.glass-thick { --glass-blur: 30px; --glass-sat: 190%; }
+.glass-thin { --glass-blur: 14px; }
+.glass-clear { --glass-tint: calc(var(--glass-tint-global, 0.55) * 0.45); }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: color-mix(in oklch, var(--glass-surface, var(--surface)) 94%, transparent); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass, .glass-clear {
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .glass::before, .glass[data-specular]::after { display: none; }
+  .scroll-edge { display: none; }
+}
+@media (prefers-contrast: more) {
+  .glass { background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; border: 1.5px solid var(--ink); }
+  .btn, .chip, .seg { border-color: var(--ink) !important; }
+}
+
+/* Scroll-edge effect: frosted band where content meets floating chrome (progressive blur) */
+.scroll-edge {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  height: calc(var(--nav-h) + 44px);
+  z-index: 40;
+  pointer-events: none;
+  opacity: var(--edge, 0);
+  transition: opacity 320ms ease;
+}
+.scroll-edge > i {
+  position: absolute;
+  inset: 0;
+  -webkit-backdrop-filter: blur(var(--b));
+  backdrop-filter: blur(var(--b));
+  mask-image: linear-gradient(to bottom, black var(--from), transparent var(--to));
+  -webkit-mask-image: linear-gradient(to bottom, black var(--from), transparent var(--to));
+}
+.scroll-edge > i:nth-child(1) { --b: 1px; --from: 0%; --to: 100%; }
+.scroll-edge > i:nth-child(2) { --b: 4px; --from: 0%; --to: 75%; }
+.scroll-edge > i:nth-child(3) { --b: 10px; --from: 0%; --to: 55%; }
+.scroll-edge > i:nth-child(4) { --b: 18px; --from: 0%; --to: 35%; }
+.scroll-edge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, color-mix(in oklch, var(--bg) calc(var(--glass-tint) * 70%), transparent), transparent);
+}
+
+/* ---------------- buttons ---------------- */
+.btn {
+  --_h: 48px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: var(--_h);
+  padding-inline: 22px;
+  border-radius: 999px;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+}
+.btn:active { transform: scale(0.97); transition-duration: 100ms; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn-lg { --_h: 56px; padding-inline: 28px; font-size: var(--t-base); }
+.btn-sm { --_h: 44px; padding-inline: 16px; }
+.btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.18), 0 8px 22px -10px color-mix(in oklch, var(--accent) 70%, transparent);
+}
+.btn-glass { color: var(--ink); }
+.btn-outline { border-color: color-mix(in oklch, var(--ink) 22%, transparent); color: var(--ink); background: transparent; }
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-outline:hover { border-color: var(--ink); }
+  .btn-glass:hover { --glass-tint: 0.8; }
+}
+.btn-block { width: 100%; }
+
+/* chips */
+.chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding-inline: 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-size: var(--t-sm); font-weight: 500; color: var(--ink-2);
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 160ms var(--ease-out);
+}
+.chip:active { transform: scale(0.97); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .chip:hover:not([aria-pressed="true"]) { border-color: var(--ink-3); color: var(--ink); } }
+
+/* segmented control (iOS) */
+.seg {
+  position: relative;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(max-content, 1fr);
+  padding: 4px;
+  border-radius: 999px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.seg::-webkit-scrollbar { display: none; }
+.seg button {
+  position: relative;
+  z-index: 1;
+  min-height: 40px;
+  padding-inline: 18px;
+  border-radius: 999px;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--ink-2);
+  transition: color 220ms ease;
+  white-space: nowrap;
+}
+.seg button[aria-selected="true"], .seg button[aria-pressed="true"] { color: var(--ink); }
+.seg-thumb {
+  position: absolute;
+  top: 4px; bottom: 4px;
+  left: 0;
+  border-radius: 999px;
+  background: var(--raised);
+  box-shadow: 0 1px 2px oklch(0% 0 0 / 0.08), 0 4px 12px -4px oklch(0% 0 0 / 0.14), inset 0 1px 0 oklch(100% 0 0 / 0.7);
+  transition: transform 250ms cubic-bezier(0.32, 1.25, 0.5, 1), width 250ms cubic-bezier(0.32, 1.25, 0.5, 1);
+  will-change: transform;
+}
+/* No slide until the first measured position is on screen (otherwise it sweeps in from x = 0 on hydration; full width in RTL). */
+.seg:not([data-ready]) .seg-thumb { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .seg-thumb { transition: none; } /* the thumb jumps; the label colour change (220ms) remains as feedback */
+}
+[data-theme="dark"] .seg-thumb { box-shadow: 0 1px 2px oklch(0% 0 0 / 0.4), inset 0 1px 0 oklch(100% 0 0 / 0.1); }
+
+/* cards (solid: content stays content) */
+.card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.card-link { transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out), border-color 260ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  .card-link:hover { transform: translateY(-2px); box-shadow: 0 18px 40px -24px oklch(20% 0.03 20 / 0.35); border-color: color-mix(in oklch, var(--metal) 40%, var(--line)); }
+  .card-link:hover .zoom > * { scale: 1.025; }
+}
+.card-link:active { transform: scale(0.985); transition-duration: 160ms; }
+.zoom { overflow: hidden; }
+.zoom > * { transition: scale 700ms var(--ease-out); }
+
+/* verified badge */
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 12px 6px 8px;
+  border-radius: 999px;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--jade-ink);
+  background: color-mix(in oklch, var(--jade) 12%, transparent);
+  border: 1px solid color-mix(in oklch, var(--jade) 26%, transparent);
+}
+.badge svg { width: 16px; height: 16px; }
+
+/* stars */
+.stars { display: inline-flex; gap: 2px; color: var(--metal); }
+.stars svg { width: 14px; height: 14px; }
+
+/* ---------------- motion: reveals ---------------- */
+/* Scroll-driven where supported; otherwise everything is simply visible. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-reveal="rise"] {
+      animation: reveal-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 42%;
+    }
+    [data-reveal="wipe"] {
+      animation: reveal-wipe linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 34%;
+    }
+    [data-reveal="focus"] {
+      animation: reveal-focus linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 60%;
+    }
+  }
+}
+@keyframes reveal-rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+@keyframes reveal-wipe { from { clip-path: inset(18% 0 0 0 round var(--radius-lg)); transform: translateY(24px) scale(0.98); } to { clip-path: inset(0 0 0 0 round var(--radius-lg)); transform: none; } }
+@keyframes reveal-focus { from { opacity: 0; filter: blur(10px); transform: translateY(14px); } }
+
+/* hero entrance (once on load) */
+@media (prefers-reduced-motion: no-preference) {
+  [data-enter] > * {
+    animation: enter 900ms var(--ease-ios) both;
+    animation-delay: calc(var(--i, 0) * 70ms + 120ms);
+  }
+  /* A child that holds glass drops the animation when it ends (backwards), so no blur(0) stays on it:
+     any filter makes an element a backdrop root, and the glass inside could not blur the page behind.
+     Other children keep `both`. Releasing their filter repaints them, and Chrome then logs the hero
+     heading as the LCP at the end of the entrance (about 4.5 s in Lighthouse's mobile run) although
+     nothing on screen changes. See DECISIONS.md. */
+  [data-enter] > :has(.glass) { animation-fill-mode: backwards; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-enter] > * { animation: fade 400ms ease both; }
+}
+@keyframes enter { from { opacity: 0; transform: translateY(18px); filter: blur(6px); } }
+@keyframes fade { from { opacity: 0; } }
+
+/* View transitions (card → detail hero) */
+::view-transition-group(.morph) { animation-duration: 460ms; animation-timing-function: var(--ease-ios); }
+::view-transition-image-pair(.morph) { animation-name: via-blur; }
+@keyframes via-blur { 30% { filter: blur(3px); } }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 260ms; }
+/* Theme switch (GlassControls): the page crossfades as root. The theme control is lifted out and shown live,
+   so its thumb slides once instead of leaving a fading copy on the old option. */
+html[data-theme-switch] .glass-controls .seg { view-transition-name: theme-switch; }
+/* Colour transitions (links, buttons, the control's own labels) would replay after the theme changed and reach
+   their new colour late, nearly vanishing midway, so they are off for the switch. Only the thumb keeps its slide. */
+html[data-theme-switch] :not(.glass-controls .seg-thumb) { transition: none !important; }
+::view-transition-old(theme-switch) { display: none; }
+::view-transition-new(theme-switch) { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+/* marquee */
+.marquee { --gap: 20px; display: flex; gap: var(--gap); overflow: hidden; mask-image: linear-gradient(90deg, transparent, black 6%, black 94%, transparent); }
+.marquee-track { display: flex; gap: var(--gap); flex: none; min-width: 100%; animation: marquee var(--dur, 90s) linear infinite; }
+.marquee[data-paused="true"] .marquee-track { animation-play-state: paused; }
+@media (hover: hover) { .marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; } }
+@keyframes marquee { to { transform: translateX(calc(-100% - var(--gap))); } }
+[dir="rtl"] .marquee-track { animation-name: marquee-rtl; }
+@keyframes marquee-rtl { to { transform: translateX(calc(100% + var(--gap))); } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; mask-image: none; scroll-snap-type: x mandatory; }
+  .marquee-track { animation: none; }
+  .marquee-track[aria-hidden="true"] { display: none; }
+}
+
+/* placeholder art marker (easy to find & replace) */
+[data-placeholder] { position: relative; }
+
+/* scrollbars for horizontal rails */
+.rail { display: grid; grid-auto-flow: column; gap: 16px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); padding-inline: var(--gutter); padding-block: 8px 24px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.rail > * { scroll-snap-align: start; }
+
+/* utility */
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.no-scroll { overflow: hidden; }
+
+/* RTL: mirror directional icons */
+[dir="rtl"] .flip-rtl { transform: scaleX(-1); }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+
+/* Print */
+@media print {
+  .scroll-edge, header[role="banner"], nav[aria-label], footer, .wa-bubble, body::after { display: none !important; }
+}

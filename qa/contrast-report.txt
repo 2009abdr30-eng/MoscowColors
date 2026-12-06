@@ -1,0 +1,46 @@
+PASS  light  ink        on bg         15.34:1 (min 4.5)
+PASS  light  ink        on surface    16.01:1 (min 4.5)
+PASS  light  ink        on surface-2  13.61:1 (min 4.5)
+PASS  light  ink        on raised     16.95:1 (min 4.5)
+PASS  light  ink        on tint       11.47:1 (min 4.5)
+PASS  light  ink-2      on bg         7.29:1 (min 4.5)
+PASS  light  ink-2      on surface    7.61:1 (min 4.5)
+PASS  light  ink-2      on surface-2  6.47:1 (min 4.5)
+PASS  light  ink-2      on raised     8.06:1 (min 4.5)
+PASS  light  ink-3      on bg         4.55:1 (min 3)  · large text and meta only
+PASS  light  ink-3      on surface    4.75:1 (min 3)  · large text and meta only
+PASS  light  on-accent  on accent     9.65:1 (min 4.5)
+PASS  light  on-accent  on accent-hover 11.91:1 (min 4.5)
+PASS  light  accent     on bg         9.65:1 (min 4.5)  · links
+PASS  light  accent     on surface    10.07:1 (min 4.5)  · links
+PASS  light  accent     on surface-2  8.56:1 (min 4.5)  · links
+PASS  light  metal-ink  on bg         5.56:1 (min 4.5)  · eyebrows, small gold text
+PASS  light  metal-ink  on surface    5.80:1 (min 4.5)
+PASS  light  metal      on bg         3.74:1 (min 3)  · icons, hairlines, large display only
+PASS  light  jade-ink   on bg         6.57:1 (min 4.5)
+PASS  light  jade-ink   on surface    6.85:1 (min 4.5)
+PASS  light  focus      on bg         4.91:1 (min 3)  · focus ring
+PASS  light  focus      on surface    5.12:1 (min 3)  · focus ring
+PASS  dark   ink        on bg         16.11:1 (min 4.5)
+PASS  dark   ink        on surface    14.68:1 (min 4.5)
+PASS  dark   ink        on surface-2  13.09:1 (min 4.5)
+PASS  dark   ink        on raised     11.88:1 (min 4.5)
+PASS  dark   ink        on tint       10.43:1 (min 4.5)
+PASS  dark   ink-2      on bg         10.54:1 (min 4.5)
+PASS  dark   ink-2      on surface    9.60:1 (min 4.5)
+PASS  dark   ink-2      on surface-2  8.57:1 (min 4.5)
+PASS  dark   ink-2      on raised     7.77:1 (min 4.5)
+PASS  dark   ink-3      on bg         6.46:1 (min 3)  · large text and meta only
+PASS  dark   ink-3      on surface    5.89:1 (min 3)  · large text and meta only
+PASS  dark   on-accent  on accent     10.68:1 (min 4.5)
+PASS  dark   on-accent  on accent-hover 12.67:1 (min 4.5)
+PASS  dark   accent     on bg         11.77:1 (min 4.5)  · links
+PASS  dark   accent     on surface    10.72:1 (min 4.5)  · links
+PASS  dark   accent     on surface-2  9.57:1 (min 4.5)  · links
+PASS  dark   metal-ink  on bg         10.51:1 (min 4.5)  · eyebrows, small gold text
+PASS  dark   metal-ink  on surface    9.58:1 (min 4.5)
+PASS  dark   metal      on bg         8.79:1 (min 3)  · icons, hairlines, large display only
+PASS  dark   jade-ink   on bg         9.66:1 (min 4.5)
+PASS  dark   jade-ink   on surface    8.80:1 (min 4.5)
+PASS  dark   focus      on bg         10.31:1 (min 3)  · focus ring
+PASS  dark   focus      on surface    9.39:1 (min 3)  · focus ring

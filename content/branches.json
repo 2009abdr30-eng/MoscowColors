@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "sheikh-zayed",
+    "name": { "en": "Sheikh Zayed", "ar": "الشيخ زايد" },
+    "mapsName": "MOSCOW COLORS BEAUTY LOUNGE & SPA ZAYED BRANCH",
+    "address": {
+      "en": "4MIX Mall, Gate 8, Beverly Hills, Second Al Sheikh Zayed, Giza",
+      "ar": "فور ميكس مول، بوابة ٨، بيفرلي هيلز، الشيخ زايد الثانية، الجيزة"
+    },
+    "street": "Beverly Hills, Gate 8",
+    "locality": "Sheikh Zayed",
+    "region": "Giza Governorate",
+    "postalCode": "11551",
+    "geo": { "lat": 30.0631203, "lng": 30.9580318 },
+    "plusCode": "3X75+66 Second Al Sheikh Zayed",
+    "category": "Spa",
+    "listedPhone": "+20 112 207 5533",
+    "hours": [
+      { "days": ["Sa", "Mo", "Tu", "We", "Th", "Fr"], "opens": "11:00", "closes": "20:30" }
+    ],
+    "closedOn": ["Su"],
+    "rating": { "value": 4.8, "count": 212 },
+    "mapsUrl": "https://www.google.com/maps/place/MOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA+ZAYED+BRANCH/@30.0631203,30.9580318,18z/data=!4m6!3m5!1s0x1458590cecb22cdf:0x13be83fa84c4cd0a!8m2!3d30.0631203!4d30.9580318!16s%2Fg%2F11y45b1pk9",
+    "reviewsUrl": "https://www.google.com/maps/place/MOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA+ZAYED+BRANCH/@30.0631203,30.9580318,18z/data=!4m17!1m10!3m9!1s0x1458590cecb22cdf:0x13be83fa84c4cd0a!2sMOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA+ZAYED+BRANCH!8m2!3d30.0631203!4d30.9580318!10e5!14m1!1BCgIgARICGAI!16s%2Fg%2F11y45b1pk9!3m5!1s0x1458590cecb22cdf:0x13be83fa84c4cd0a!8m2!3d30.0631203!4d30.9580318!16s%2Fg%2F11y45b1pk9",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=30.0631203,30.9580318",
+    "embedQuery": "MOSCOW COLORS BEAUTY LOUNGE & SPA ZAYED BRANCH",
+    "notes": "Reviews mention a 'Beverly Hills branch': this is the same branch (4MIX Mall, Gate 8, Beverly Hills).",
+    "source": "Google Maps place page, read in a browser",
+    "fetchedAt": "2026-12-05",
+    "verified": true
+  },
+  {
+    "slug": "zamalek",
+    "name": { "en": "Zamalek", "ar": "الزمالك" },
+    "mapsName": "MOSCOW COLORS BEAUTY LOUNGE & SPA",
+    "address": {
+      "en": "El Yamama Center, first floor, Taha Hussein Street, Zamalek, Cairo",
+      "ar": "مركز اليمامة، الدور الأول، شارع طه حسين، الزمالك، القاهرة"
+    },
+    "street": "Taha Hussein Street",
+    "locality": "Zamalek",
+    "region": "Cairo Governorate",
+    "postalCode": "11561",
+    "geo": { "lat": 30.0638267, "lng": 31.2207386 },
+    "plusCode": "367C+G7 Zamalek",
+    "category": "Beauty salon",
+    "listedPhone": "+20 101 432 4760",
+    "hours": [
+      { "days": ["Sa", "Mo", "Tu", "We", "Th", "Fr"], "opens": "11:00", "closes": "20:00" }
+    ],
+    "closedOn": ["Su"],
+    "rating": { "value": 4.4, "count": 313 },
+    "mapsUrl": "https://www.google.com/maps/place/MOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA/@30.0638267,31.2181583,17z/data=!3m1!4b1!4m6!3m5!1s0x145859fe2ae45f7f:0xb3a3e656234e85f9!8m2!3d30.0638267!4d31.2207386!16s%2Fg%2F11ny1jbhwd",
+    "reviewsUrl": "https://www.google.com/maps/place/MOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA/@30.0638267,31.2181583,17z/data=!3m1!4b1!4m6!3m5!1s0x145859fe2ae45f7f:0xb3a3e656234e85f9!8m2!3d30.0638267!4d31.2207386!16s%2Fg%2F11ny1jbhwd",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=30.0638267,31.2207386",
+    "embedQuery": "MOSCOW COLORS BEAUTY LOUNGE & SPA Zamalek",
+    "notes": "Street number '3' and 'first floor' come from the Facebook page intro. Google lists 010 1432 4760 for this branch, which differs from the official booking line.",
+    "source": "Google Maps place page + Facebook page intro, read in a browser",
+    "fetchedAt": "2026-12-05",
+    "verified": true
+  }
+]

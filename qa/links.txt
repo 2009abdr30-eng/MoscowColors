@@ -1,0 +1,23 @@
+Link check (2026-12-06T14:14:38.972Z), base http://localhost:3100
+64 pages · 3208 links · 98 internal URLs checked · 15 external URLs listed (run with --external to check them)
+Official line: tel:+201122075533 · WhatsApp: https://wa.me/201122075533
+
+No failures.
+
+
+External links
+  https://huffs.net/pages/how-to-use
+  https://huffs.net/products/huffs-professional-hair-treatment-repair-nourishing-formula
+  https://web.facebook.com/moscowcolorsegypt/
+  https://www.google.com/maps/dir/?api=1&destination=30.0631203,30.9580318
+  https://www.google.com/maps/dir/?api=1&destination=30.0638267,31.2207386
+  https://www.google.com/maps/place/MOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA+ZAYED+BRANCH/@30.0631203,30.9580318,18z/data=!4m17!1m10!3m9!1s0x1458590cecb22cdf:0x13be83fa84c4cd0a!2sMOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA+ZAYED+BRANCH!8m2!3d30.0631203!4d30.9580318!10e5!14m1!1BCgIgARICGAI!16s%2Fg%2F11y45b1pk9!3m5!1s0x1458590cecb22cdf:0x13be83fa84c4cd0a!8m2!3d30.0631203!4d30.9580318!16s%2Fg%2F11y45b1pk9
+  https://www.google.com/maps/place/MOSCOW+COLORS+BEAUTY+LOUNGE+%26+SPA/@30.0638267,31.2181583,17z/data=!3m1!4b1!4m6!3m5!1s0x145859fe2ae45f7f:0xb3a3e656234e85f9!8m2!3d30.0638267!4d31.2207386!16s%2Fg%2F11ny1jbhwd
+  https://www.instagram.com/lipcolorbyraniarefaatt/p/DgX0a9rxgjq/
+  https://www.instagram.com/lipcolorbyraniarefaatt/p/DgYUE5OkSJw/
+  https://www.instagram.com/moscowcolors/
+  https://www.instagram.com/moscowcolors/p/DgYGMdrovij/
+  https://www.instagram.com/moscowcolors/reel/Df-W3ngBZ00/
+  https://www.instagram.com/moscowcolors/reel/DgaHzeYI0q7/
+  https://www.instagram.com/moscowcolors/reel/Dgj_tFdMb-p/
+  https://www.tiktok.com/@moscowcolors
