@@ -64,7 +64,6 @@
     "seeTeam": "Meet the team",
     "seeBranch": "Branch details",
     "followInstagram": "Follow {handle}",
-    "showMap": "Show map",
     "viewTreatment": "View treatment"
   },
   "official": {
@@ -138,7 +137,6 @@
     "hours": "Opening hours",
     "closed": "Closed",
     "address": "Address",
-    "mapConsent": "The map loads from Google when you press the button.",
     "mapTitle": "Map of Moscow Colors {branch}",
     "call": "Call this branch"
   },

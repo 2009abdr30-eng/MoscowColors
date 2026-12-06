@@ -64,7 +64,6 @@
     "seeTeam": "تعرّفي على الفريق",
     "seeBranch": "تفاصيل الفرع",
     "followInstagram": "تابعي {handle}",
-    "showMap": "اعرضي الخريطة",
     "viewTreatment": "تفاصيل العلاج"
   },
   "official": {
@@ -138,7 +137,6 @@
     "hours": "مواعيد العمل",
     "closed": "مغلق",
     "address": "العنوان",
-    "mapConsent": "تُحمَّل الخريطة من جوجل عند الضغط على الزر.",
     "mapTitle": "خريطة موسكو كالرز {branch}",
     "call": "اتصلي بالفرع"
   },

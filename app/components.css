@@ -582,20 +582,9 @@ html[data-intro] .intro {
 .branch-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .branch-more { justify-self: start; font-weight: 600; font-size: var(--t-sm); }
 
-/* map (click to load) */
+/* map: the live Google map, lazy-loaded (components/sections/MapEmbed.tsx) */
 .map { position: relative; aspect-ratio: 16 / 9; background: var(--surface-2); overflow: hidden; }
 .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.map-placeholder {
-  position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 12px;
-  padding: 16px; text-align: center;
-  background: radial-gradient(55% 75% at 50% 42%, color-mix(in oklch, var(--c-champagne) 24%, transparent), transparent), var(--surface-2);
-}
-.map-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
-.map-lines path { fill: none; stroke: color-mix(in oklch, var(--ink) 12%, transparent); stroke-width: 7; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.map-pin { position: relative; color: var(--accent); }
-.map-pin svg { width: 36px; height: 36px; }
-.map-placeholder .btn, .map-note { position: relative; }
-.map-note { max-width: 34ch; }
 
 /* ---------- instagram ---------- */
 .insta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }

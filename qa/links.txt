@@ -1,4 +1,4 @@
-Link check (2026-12-06T14:14:38.972Z), base http://localhost:3100
+Link check (2026-12-06T14:54:56.889Z), base http://localhost:3100
 64 pages · 3208 links · 98 internal URLs checked · 15 external URLs listed (run with --external to check them)
 Official line: tel:+201122075533 · WhatsApp: https://wa.me/201122075533
 
